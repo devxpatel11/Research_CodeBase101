@@ -1,3 +1,5 @@
+> **Status: protocol only.** No adjudication under this rubric has been carried out. To run one, use `python -m src.frontiers.annotation_kit make`.
+
 # Independent Compliance Adjudication Rubric and Sampling Protocol
 
 ## 1. Purpose and Scope

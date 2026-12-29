@@ -1,0 +1,18 @@
+{
+ "weights": {
+  "category": 1.0,
+  "buyer": 0.5,
+  "similar": 1,
+  "register": 2
+ },
+ "grid_best": 0.5959453952730237,
+ "grid_worst": 0.5230236348818255,
+ "n_val_grid": 818,
+ "n_queries": {
+  "train": 7759,
+  "validation": 2452,
+  "test": 5247
+ },
+ "n_catalogue": 15340,
+ "pool": 200
+}

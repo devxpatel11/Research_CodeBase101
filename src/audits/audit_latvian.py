@@ -150,7 +150,7 @@ def main():
         }
     }
 
-    out_path = os.path.join("experiments", "metrics", "latvian_audit_report.json")
+    out_path = os.path.join("experiments", "audits", "latvian_audit_report.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
     print(f"\n[SUCCESS] Saved comprehensive Latvian audit report to {out_path}")

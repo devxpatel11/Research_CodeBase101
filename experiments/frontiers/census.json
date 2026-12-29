@@ -1,0 +1,125 @@
+{
+ "catalogue at test start": {
+  "n": 15340,
+  "P1": {
+   "PASS": 15340,
+   "UNKNOWN": 0,
+   "FAIL": 0
+  },
+  "P2": {
+   "PASS": 15326,
+   "UNKNOWN": 0,
+   "FAIL": 14
+  },
+  "P3": {
+   "PASS": 10912,
+   "UNKNOWN": 4428,
+   "FAIL": 0
+  },
+  "Profile A": {
+   "PASS": 15326,
+   "UNKNOWN": 0,
+   "FAIL": 14
+  },
+  "Profile B": {
+   "PASS": 10912,
+   "UNKNOWN": 4414,
+   "FAIL": 14
+  }
+ },
+ "retrieved test pairs": {
+  "n": 1049400,
+  "P1": {
+   "PASS": 1049400,
+   "UNKNOWN": 0,
+   "FAIL": 0
+  },
+  "P2": {
+   "PASS": 1049255,
+   "UNKNOWN": 0,
+   "FAIL": 145
+  },
+  "P3": {
+   "PASS": 802368,
+   "UNKNOWN": 247032,
+   "FAIL": 0
+  },
+  "Profile A": {
+   "PASS": 1049255,
+   "UNKNOWN": 0,
+   "FAIL": 145
+  },
+  "Profile B": {
+   "PASS": 802368,
+   "UNKNOWN": 246887,
+   "FAIL": 145
+  }
+ },
+ "awarded test pairs": {
+  "n": 6594,
+  "P1": {
+   "PASS": 6594,
+   "UNKNOWN": 0,
+   "FAIL": 0
+  },
+  "P2": {
+   "PASS": 6590,
+   "UNKNOWN": 0,
+   "FAIL": 4
+  },
+  "P3": {
+   "PASS": 5030,
+   "UNKNOWN": 1564,
+   "FAIL": 0
+  },
+  "Profile A": {
+   "PASS": 6590,
+   "UNKNOWN": 0,
+   "FAIL": 4
+  },
+  "Profile B": {
+   "PASS": 5030,
+   "UNKNOWN": 1560,
+   "FAIL": 4
+  }
+ },
+ "awarded pairs, all lots": {
+  "n": 35307,
+  "P1": {
+   "PASS": 35307,
+   "UNKNOWN": 0,
+   "FAIL": 0
+  },
+  "P2": {
+   "PASS": 35242,
+   "UNKNOWN": 0,
+   "FAIL": 65
+  },
+  "P3": {
+   "PASS": 27973,
+   "UNKNOWN": 7334,
+   "FAIL": 0
+  },
+  "Profile A": {
+   "PASS": 35242,
+   "UNKNOWN": 0,
+   "FAIL": 65
+  },
+  "Profile B": {
+   "PASS": 27966,
+   "UNKNOWN": 7276,
+   "FAIL": 65
+  }
+ },
+ "leading_zero": {
+  "companies": 136,
+  "valid_after_padding": 136,
+  "awarded_pairs": 442,
+  "awarded_test_pairs": 103
+ },
+ "winner_registered_after": {
+  "publication": 65,
+  "award": 11,
+  "companies": 41
+ }
+}
