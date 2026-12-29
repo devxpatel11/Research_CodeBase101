@@ -52,3 +52,7 @@ data/frontiers/boe/pools.parquet
 data/frontiers/registry.jsonl
 data/frontiers/annotation/
 figures/frontiers/*.tif
+
+.cache/
+.pytest_cache/
+__pycache__/

@@ -1,0 +1,10 @@
+{
+ "pairs": 35307,
+ "names_tested": 32289,
+ "winner_named_in_text": 39,
+ "random_firm_named_in_text": 2,
+ "lots_mentioning_award_wording": 1072,
+ "test_lots_named": 5,
+ "ndcg_all": 0.23981799733793366,
+ "ndcg_without_named": 0.239941369731154
+}

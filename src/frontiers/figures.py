@@ -118,37 +118,56 @@ def fig4():
 
 
 def fig5():
-    e = J("equity"); keys = [k for k in e]
-    fig, ax = plt.subplots(figsize=(W2, 3.5), layout="constrained")
-    pos, y = [], 0
-    for i, k in enumerate(keys):
-        if k in ("age under 3 years", "1 award", "commercial company"): y -= .6
-        pos.append(y); y -= 1
-    for yi, k in zip(pos, keys):
-        v = e[k]; c = DARK if k.startswith("all") else BLUE if "age" in k else GREEN if "award" in k else ORANGE
-        ax.errorbar(100 * v["unknown"], yi, xerr=[[100 * (v["unknown"] - v["lo"])], [100 * (v["hi"] - v["unknown"])]], fmt="o", color=c, ms=6, capsize=3, lw=1.5)
-    ax.axvline(100 * e["all awarded firms"]["unknown"], color=GREY, lw=1, ls=":", zorder=0)
-    ax.set_yticks(pos, [f"{k[0].upper() + k[1:]} (n = {e[k]['n']:,})" for k in keys]); ax.set(xlabel="Firms whose manpower predicate is UNKNOWN (%)", xlim=(0, 100)); ax.tick_params(axis="y", length=0)
-    return fig
-
-
-def fig6():
-    s, r = pd.DataFrame(J("simulation")), J("rci")
-    fig, ax = plt.subplots(1, 2, figsize=(W2, 3.0), layout="constrained")
+    s, h = pd.DataFrame(J("simulation")), J("robust_review")["missing"]
+    fig, ax = plt.subplots(1, 2, figsize=(W2, 3.1), layout="constrained")
     for n, c, lab in (("strict", BLUE, "UNKNOWN withheld"), ("relaxed", ORANGE, "UNKNOWN cleared")):
         for m, ls, mk in ((.1, ":", "^"), (.3, "--", "s"), (.5, "-", "o")):
             d = s[s.missing == m]
             ax[0].errorbar(100 * d.error, 100 * d[n], 100 * d[n + "_sd"], ls=ls, marker=mk, color=c, ms=4, lw=1.5, capsize=2, label=f"{lab}, {100*m:.0f}% missing")
-    ax[0].set(xlabel="Wrong entries among recorded evidence (%)", ylabel="Ineligible firms in top 10 (%)", ylim=(-.1, 6.6)); ax[0].legend(loc="upper left", ncols=1, fontsize=8, labelspacing=.25)
-    b = [float(k) for k in r["test"]]; v = list(r["test"].values())
-    ax[1].errorbar(b, [x["diff"]["mean"] for x in v], err([x["diff"] for x in v]), fmt="-o", color=GREEN, ms=5, capsize=3, lw=1.8)
-    ax[1].axhline(0, color=GREY, lw=1, ls=":"); ax[1].axvline(r["beta"], color=PURPLE, lw=1.2, ls="--"); ax[1].text(r["beta"] + .012, -.052, f"chosen on\nvalidation: {r['beta']:g}", color=PURPLE, fontsize=8)
-    ax[1].set(xlabel="Weight β of documentation index", ylabel="Change in NDCG@10", ylim=(-.06, .006))
+    ax[0].set(xlabel="Wrong entries among recorded evidence (%)", ylabel="Ineligible firms in top 10 (%)", ylim=(-.1, 6.6)); ax[0].legend(loc="upper left", fontsize=8, labelspacing=.25)
+    v = list(h.values()); x = [100 * r["unknown_share"] for r in v]
+    for k, c, mk, ls, lab in (("lazy_ndcg", GREEN, "o", "-", "Gate with lazy review"), ("strict_ndcg", BLUE, "^", "--", "Strict gate")):
+        ax[1].errorbar(x, [r[k]["mean"] for r in v], err([r[k] for r in v]), ls=ls, marker=mk, color=c, ms=5, capsize=3, lw=1.8, label=lab)
+    for xi, r in zip(x, v):
+        ax[1].text(xi, r["lazy_ndcg"]["hi"] + .006, f"{r['lazy']['mean']:.1f}", ha="center", fontsize=8, color=GREEN)
+    ax[1].text(x[0] - 4, .292, "Checks per lot:", fontsize=8, color=GREEN)
+    ax[1].set(xlabel="Pool firms with UNKNOWN status (%)", ylabel="NDCG@10", ylim=(0, .31), xlim=(17, 98)); ax[1].legend(loc="lower left")
     letter(ax[0], "a", -.1); letter(ax[1], "b", -.12)
     return fig
 
 
-ALL = dict(Figure1=fig1, Figure2=fig2, Figure3=fig3, Figure4=fig4, Figure5=fig6, Figure6=fig5)
+def fig6():
+    e, r = J("equity"), J("robust_young")
+    fig, ax = plt.subplots(1, 2, figsize=(W2, 3.7), layout="constrained", gridspec_kw=dict(width_ratios=[1.15, 1]))
+    pos, y = [], 0
+    for k in e:
+        if k in ("age under 3 years", "1 award", "commercial company"): y -= .6
+        pos.append(y); y -= 1
+    for yi, k in zip(pos, e):
+        v = e[k]; c = DARK if k.startswith("all") else BLUE if "age" in k else GREEN if "award" in k else ORANGE
+        ax[0].errorbar(100 * v["unknown"], yi, xerr=[[100 * (v["unknown"] - v["lo"])], [100 * (v["hi"] - v["unknown"])]], fmt="o", color=c, ms=5, capsize=3, lw=1.5)
+    ax[0].axvline(100 * e["all awarded firms"]["unknown"], color=GREY, lw=1, ls=":", zorder=0)
+    ax[0].set_yticks(pos, [f"{k[0].upper() + k[1:]} ({e[k]['n']:,})" for k in e]); ax[0].set(xlabel="Firms with UNKNOWN manpower (%)", xlim=(0, 100)); ax[0].tick_params(axis="y", length=0)
+    ks, w = ["under 3 years", "3 to 10 years", "over 10 years"], .26
+    for j, (p, c, hatch, lab) in enumerate((("no gate", ORANGE, "", "No gate"), ("strict gate", BLUE, "//", "Strict gate"), ("lazy review", GREEN, "..", "Gate with lazy review"))):
+        v = [r[k]["top10"][p] for k in ks]
+        ax[1].bar(np.arange(3) + (j - 1) * w, [x["mean"] for x in v], w * .92, color=c, hatch=hatch, edgecolor="white", lw=.5, label=lab)
+        ax[1].errorbar(np.arange(3) + (j - 1) * w, [x["mean"] for x in v], err(v), fmt="none", ecolor=DARK, capsize=3, lw=1.2)
+    ax[1].set_xticks(range(3), [f"{k.capitalize()}\n(n = {r[k]['retrieved_winners']:,})" for k in ks]); ax[1].set(xlabel="Age of winning firm at the call", ylabel="Retrieved winners placed in top 10", ylim=(0, 1)); ax[1].legend(loc="upper center")
+    letter(ax[0], "a", -.45, 1.02); letter(ax[1], "b", -.14, 1.02)
+    return fig
+
+
+def figS1():
+    r = J("rci"); fig, ax = plt.subplots(figsize=(3.5, 2.8), layout="constrained")
+    b = [float(k) for k in r["test"]]; v = list(r["test"].values())
+    ax.errorbar(b, [x["diff"]["mean"] for x in v], err([x["diff"] for x in v]), fmt="-o", color=GREEN, ms=5, capsize=3, lw=1.8)
+    ax.axhline(0, color=GREY, lw=1, ls=":"); ax.axvline(r["beta"], color=PURPLE, lw=1.2, ls="--"); ax.text(r["beta"] + .012, -.052, f"chosen on\nvalidation: {r['beta']:g}", color=PURPLE, fontsize=8)
+    ax.set(xlabel="Weight β of documentation index", ylabel="Change in NDCG@10", ylim=(-.06, .006))
+    return fig
+
+
+ALL = dict(Figure1=fig1, Figure2=fig2, Figure3=fig3, Figure4=fig4, Figure5=fig5, Figure6=fig6, FigureS1=figS1)
 
 
 def main():

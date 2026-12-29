@@ -87,3 +87,14 @@ def test_ledger_uses_only_awards_before_decision():
         assert np.array_equal(f["total"], np.bincount(w.ev_comp[past], minlength=w.n_c))
         sib = np.flatnonzero(w.tender == w.tender[q])
         assert not L.available(q)[sib].any()
+
+
+def test_vectorized_review_equals_algorithm():
+    from src.frontiers.robustness import lazy
+    rs = np.random.RandomState(4)
+    for _ in range(300):
+        q = np.repeat([3, 1, 7], [6, 9, 4]); s = rs.rand(19); g = rs.choice([-1, 0, 1], 19, p=[.1, .5, .4]); ok = rs.rand(19) < .6
+        shown, rev = lazy(q, s, g, ok, 3)
+        for x in (3, 1, 7):
+            i = np.flatnonzero(q == x); a, r = G.lazy_review(s[i], s[i], g[i], 3, lambda j: (ok[i[j]], s[i[j]]))
+            assert set(i[a]) == set(i[shown[i]]) and set(i[r]) == set(i[rev[i]])
