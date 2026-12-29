@@ -21,6 +21,15 @@ MONO.update({"rel_" + c: 1 for c in REL if c not in ("total", "rrf")})
 NEG_FRAC = 0.35                                              # share of retrieved non-winners kept for fitting
 
 
+def logistic(C, X, y, **kw):
+    """Logistic regression solved to full precision. The default solver stops early, and its result then depends on thread timing."""
+    return LogisticRegression(C=C, solver="newton-cholesky", tol=1e-8, max_iter=100, **kw).fit(X, y)
+
+
+def scaler(X):
+    return StandardScaler().fit(X.astype(np.float64))
+
+
 def load():
     df = pd.read_parquet(OUT_DATA / "pools.parquet")
     df["split"] = df.split.astype(str)
@@ -48,8 +57,8 @@ class PairRankNet:
 
     def fit(self, X, y, g):
         rs = np.random.RandomState(self.seed)
-        self.sc = StandardScaler().fit(X)
-        X, D, s = self.sc.transform(X), [], 0
+        self.sc = scaler(X)
+        X, D, s = self.sc.transform(X.astype(np.float64)), [], 0
         for n in g:
             p, m = np.flatnonzero(y[s:s + n] == 1) + s, np.flatnonzero(y[s:s + n] == 0) + s
             for i in p:
@@ -57,11 +66,11 @@ class PairRankNet:
             s += n
         D = np.vstack(D)
         sg = rs.choice([-1, 1], len(D))
-        self.m = LogisticRegression(C=self.C, fit_intercept=False, max_iter=500).fit(D * sg[:, None], sg)
+        self.m = logistic(self.C, D * sg[:, None], sg, fit_intercept=False)
         return self
 
     def predict(self, X):
-        return self.sc.transform(X) @ self.m.coef_.ravel()
+        return self.sc.transform(X.astype(np.float64)) @ self.m.coef_.ravel()
 
 
 def lgbm(params, X, y, g, rounds, seed, val=None):
@@ -113,8 +122,8 @@ def main():
         note("Random forest (pointwise)", dict(max_depth=d, min_samples_leaf=l, max_features=f), nd(va_op, m.predict_proba(Xv)[:, 1]).ndcg.mean())
         C = float(10 ** rs.uniform(-4, 1))
         m = PairRankNet(C).fit(Xt, yt, gt); note("Linear RankNet (pairwise)", dict(C=C), nd(va_op, m.predict(Xv)).ndcg.mean())
-        sc = StandardScaler().fit(Xt); m = LogisticRegression(C=C, max_iter=500).fit(sc.transform(Xt), yt)
-        note("Logistic regression (pointwise)", dict(C=C), nd(va_op, m.decision_function(sc.transform(Xv))).ndcg.mean())
+        sc = scaler(Xt); m = logistic(C, sc.transform(Xt.astype(np.float64)), yt)
+        note("Logistic regression (pointwise)", dict(C=C), nd(va_op, m.decision_function(sc.transform(Xv.astype(np.float64)))).ndcg.mean())
         print("trial", i, round(time.time() - t0), {k: round(v["val_ndcg10"], 4) for k, v in best.items()}, flush=True)
     J("tuning", dict(best=best, log=log))
 
@@ -131,9 +140,9 @@ def main():
     b = best["Random forest (pointwise)"]["cfg"]
     seeds("Random forest (pointwise)", lambda s: RandomForestClassifier(150, n_jobs=2, max_samples=.3, random_state=s, **b).fit(Xf, yf).predict_proba(Xe)[:, 1])
     seeds("Linear RankNet (pairwise)", lambda s: PairRankNet(best["Linear RankNet (pairwise)"]["cfg"]["C"], seed=s).fit(Xf, yf, gf).predict(Xe))
-    sc = StandardScaler().fit(Xf)
-    lr = LogisticRegression(C=best["Logistic regression (pointwise)"]["cfg"]["C"], max_iter=500).fit(sc.transform(Xf), yf)
-    S["Logistic regression (pointwise)"] = lr.decision_function(sc.transform(Xe))[None]
+    sc = scaler(Xf)
+    lr = logistic(best["Logistic regression (pointwise)"]["cfg"]["C"], sc.transform(Xf.astype(np.float64)), yf)
+    S["Logistic regression (pointwise)"] = lr.decision_function(sc.transform(Xe.astype(np.float64)))[None]
     te = te.assign(noise=np.random.RandomState(1).rand(len(te)))
     S["Random order"] = te.noise.to_numpy()[None]
     S["Supplier popularity"] = (te.total + 1e-6 * te.noise).to_numpy()[None]

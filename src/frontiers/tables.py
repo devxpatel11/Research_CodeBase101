@@ -104,7 +104,7 @@ def build():
                          cpv_label=c[0][1] if c else "", n_cpv=len(c), title=_first(d, "HAS_TITLE"),
                          desc=_first(d, "HAS_DESCRIPTION"),
                          lot_depts="|".join(sorted(dpt.get(x, ("", ""))[0] for x in d.get("LOCATED_AT", [])))))
-        aw += [dict(lot_id=d["_id"], company_id=x) for x in set(d.get("AWARDED_TO", []))]
+        aw += [dict(lot_id=d["_id"], company_id=x) for x in sorted(set(d.get("AWARDED_TO", [])))]
     lots, aw = pd.DataFrame(lots), pd.DataFrame(aw)
 
     # Parent-tender chronological split: identical rule and counts to the original manifest.
