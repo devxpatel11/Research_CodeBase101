@@ -1,5 +1,6 @@
 """Draws every manuscript figure from experiments/frontiers/*.json. No number is typed in."""
 import json
+from PIL import Image
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -173,7 +174,8 @@ ALL = dict(Figure1=fig1, Figure2=fig2, Figure3=fig3, Figure4=fig4, Figure5=fig5,
 def main():
     style(); FIGS.mkdir(parents=True, exist_ok=True)
     for n, f in ALL.items():
-        g = f(); g.savefig(FIGS / f"{n}.png"); g.savefig(FIGS / f"{n}.tif", pil_kwargs=dict(compression="tiff_lzw")); plt.close(g)
+        g = f(); g.savefig(FIGS / f"{n}.png"); plt.close(g)
+        im = Image.open(FIGS / f"{n}.png"); im.convert("RGB").save(FIGS / f"{n}.tif", compression="tiff_lzw", dpi=im.info["dpi"])  # journals ask for RGB without transparency
 
 
 if __name__ == "__main__":
