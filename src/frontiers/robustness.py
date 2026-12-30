@@ -1,7 +1,7 @@
 """Second-pass checks: text leakage, neural baseline, ablations, later windows, review rules, reviewer error,
 missing-evidence sweep, and outcomes for young firms. Reads the frozen pools; writes experiments/frontiers/robust_*.json.
 
-  python -m src.frontiers.robustness [part ...]      parts: leak neural ablation windows review young
+  python -m src.frontiers.robustness [part ...]      parts: leak neural ensemble ablation windows review young
 """
 import sys
 import time
@@ -72,11 +72,10 @@ def leak(D):
 
 
 # ------------------------------------------------------------------------------------------------ neural baseline
-def neural(D):
+def neural_trainer(D):
     """RankNet as a multilayer perceptron (two hidden layers) on the same features, rows and 12-trial budget."""
     import torch
     torch.set_num_threads(2)
-    df = D.df
 
     def train(a, cfg, seed, epochs, val=None):
         torch.manual_seed(seed); rs = np.random.RandomState(seed)
@@ -105,7 +104,11 @@ def neural(D):
                 if ep + 1 - state >= 6: break
         net.eval()
         return (lambda d: net(torch.tensor(sc.transform(d[FEATURES].to_numpy()), dtype=torch.float32)).detach().numpy().ravel()), bestv, state
+    return train
 
+
+def neural(D):
+    df, train = D.df, neural_trainer(D)
     a, v = D.fit_rows(df.split.to_numpy() == "train"), df[df.split == "validation"]
     rs, log = np.random.RandomState(7), []
     for i in range(12):
@@ -119,6 +122,39 @@ def neural(D):
     out = dict(best=b, log=log, ndcg=ci(m.ndcg, D.codes, D.W), recall=ci(m.recall, D.codes, D.W), mrr=ci(m.mrr, D.codes, D.W),
                seed_sd=float(np.std([x.ndcg.mean() for x in f], ddof=1)), diff_main_minus_this=ci(ref.ndcg, D.codes, D.W, m.ndcg))
     J("robust_neural", out); print({k: out[k] for k in ("best", "ndcg", "recall", "diff_main_minus_this")})
+
+
+# ------------------------------------------------------------------------------------------------ model combination
+def ensemble(D):
+    """Equal-weight mean of per-lot standardized scores. The member set is chosen on validation NDCG@10 only."""
+    from itertools import combinations
+    from sklearn.ensemble import RandomForestClassifier
+    N = ("LambdaMART", "LambdaMART (monotone)", "Random forest (pointwise)", "Neural RankNet (pairwise)")
+    a, v = D.fit_rows(D.df.split.to_numpy() == "train"), D.df[D.df.split == "validation"]
+    fv = D.fit_rows(D.df.split.to_numpy() != "test")
+    nb = json.load(open(OUT_RES / "robust_neural.json"))["best"]; train = neural_trainer(D)
+
+    def z(s, d):
+        g = pd.Series(np.asarray(s, float)).groupby(d.q.to_numpy())
+        return ((s - g.transform("mean")) / g.transform("std").replace(0, 1)).to_numpy()
+
+    def scores(fit, d, seed):
+        X, y, g = fit[FEATURES].to_numpy(), fit.y.to_numpy(), groups(fit); Z = d[FEATURES].to_numpy(); o = {}
+        for n in N[:2]:
+            o[n] = lgbm(D.best[n]["cfg"], X, y, g, D.best[n]["rounds"], seed).predict(Z)
+        o[N[2]] = RandomForestClassifier(150, n_jobs=2, max_samples=.3, random_state=seed, **D.best[N[2]]["cfg"]).fit(X, y).predict_proba(Z)[:, 1]
+        o[N[3]] = train(fit, nb["cfg"], seed, nb["epochs"])[0](d)
+        return {n: z(s, d) for n, s in o.items()}
+
+    sv = scores(a, v, 42); val = {c: float(D.ev(sum(sv[n] for n in c), v).ndcg.mean()) for k in range(1, 5) for c in combinations(N, k)}
+    pick = max(val, key=val.get); print(pick, val, flush=True)
+    st = [scores(fv, D.te, s) for s in SEEDS]
+    S = np.array([sum(o[n] for n in pick) for o in st]); np.save(OUT_DATA / "ensemble_scores.npy", S)
+    f = [D.ev(s) for s in S]; m = sum(f) / len(f); ref = sum(D.ev(s) for s in D.SC) / len(D.SC)
+    J("robust_ensemble", dict(validation={" + ".join(k): x for k, x in val.items()}, chosen=list(pick),
+                              **{k: ci(m[k], D.codes, D.W) for k in ("ndcg", "recall", "mrr")},
+                              diff_vs_main=ci(m.ndcg, D.codes, D.W, ref.ndcg), diff_vs_main_recall=ci(m.recall, D.codes, D.W, ref.recall)))
+    print(m[["ndcg", "recall", "mrr"]].mean(), ci(m.ndcg, D.codes, D.W, ref.ndcg))
 
 
 # ------------------------------------------------------------------------------------------------ ablations
@@ -264,7 +300,7 @@ def young(D):
     J("robust_young", out)
 
 
-PARTS = dict(leak=leak, neural=neural, ablation=ablation, windows=windows, review=review, young=young)
+PARTS = dict(leak=leak, neural=neural, ensemble=ensemble, ablation=ablation, windows=windows, review=review, young=young)
 
 if __name__ == "__main__":
     D = Data(); t0 = time.time()

@@ -1,8 +1,10 @@
 import itertools
+import json
 import numpy as np
 import pandas as pd
 import pytest
 from src.frontiers import gate as G
+from src.frontiers.config import OUT_DATA
 from src.frontiers.metrics import per_query, boot_weights, ci
 from src.frontiers.tables import luhn_ok
 
@@ -76,7 +78,6 @@ def test_bootstrap_difference_matches_table():
 
 
 def test_ledger_uses_only_awards_before_decision():
-    from src.frontiers.config import OUT_DATA
     if not (OUT_DATA / "lots.parquet").exists():
         pytest.skip("run src.frontiers.tables first")
     from src.frontiers.ledger import World, Ledger
@@ -98,3 +99,28 @@ def test_vectorized_review_equals_algorithm():
         for x in (3, 1, 7):
             i = np.flatnonzero(q == x); a, r = G.lazy_review(s[i], s[i], g[i], 3, lambda j: (ok[i[j]], s[i[j]]))
             assert set(i[a]) == set(i[shown[i]]) and set(i[r]) == set(i[rev[i]])
+
+
+def test_registry_score_counts_only_firms_closed_before_the_call(tmp_path, monkeypatch):
+    """Synthetic register: the script must flag a closure on or before the call and ignore a later one."""
+    if not (OUT_DATA / "test_pool.parquet").exists():
+        pytest.skip("run src.frontiers.experiments first")
+    from src.frontiers import registry_check as R
+    c = pd.read_parquet(R.OUT_DATA / "companies.parquet"); te = pd.read_parquet(R.OUT_DATA / "test_pool.parquet")
+    te = te[te.retrieved & (te.gA == 1)]
+    from src.frontiers.experiments import load
+    pub = load()[2]["pub"]; n = te.c.value_counts(); once = n[n == 1].index[:2]
+    rows = te[te.c.isin(once)].set_index("c"); a, b = once
+    day = lambda f, d: str((pub.iloc[rows.q[f]] + pd.Timedelta(days=d)).date())
+    S = c.siren.str.zfill(9)
+    (tmp_path / "r.jsonl").write_text("".join(json.dumps(dict(siren=S[f], found=True, closed=x)) + "\n" for f, x in ((a, day(a, 0)), (b, day(b, 1)))))
+    monkeypatch.setattr(R, "STORE", tmp_path / "r.jsonl"); monkeypatch.setattr(R, "OUT_RES", tmp_path); R.score()
+    o = json.load(open(tmp_path / "registry_check.json"))
+    assert o["firms_found"] == 2 and o["gA"]["false_clearance"]["k"] == 1 and o["gA"]["false_clearance"]["n"] == 2
+
+
+def test_activity_labels_are_complete_and_blind():
+    d = OUT_DATA / "activity_labels"; k = pd.read_csv(d / "key.csv"); sheet = (d / "sheet.txt").read_text()
+    for f in d.glob("labels_*.csv"):
+        x = pd.read_csv(f, dtype=str); assert sorted(x.item) == sorted(k.item) and x.label.isin(list("012U")).all()
+    assert not any(w in sheet for w in ("LambdaMART", "winner", "ELIGIBLE", "REVIEW"))

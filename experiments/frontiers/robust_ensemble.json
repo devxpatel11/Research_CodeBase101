@@ -1,0 +1,48 @@
+{
+ "validation": {
+  "LambdaMART": 0.20456499589284027,
+  "LambdaMART (monotone)": 0.20280699109144246,
+  "Random forest (pointwise)": 0.20071925458029652,
+  "Neural RankNet (pairwise)": 0.2024134670967524,
+  "LambdaMART + LambdaMART (monotone)": 0.2066728190009102,
+  "LambdaMART + Random forest (pointwise)": 0.20375414444012435,
+  "LambdaMART + Neural RankNet (pairwise)": 0.20931130933851413,
+  "LambdaMART (monotone) + Random forest (pointwise)": 0.20356406225581483,
+  "LambdaMART (monotone) + Neural RankNet (pairwise)": 0.2067865063569867,
+  "Random forest (pointwise) + Neural RankNet (pairwise)": 0.20533815686627274,
+  "LambdaMART + LambdaMART (monotone) + Random forest (pointwise)": 0.2038824203742123,
+  "LambdaMART + LambdaMART (monotone) + Neural RankNet (pairwise)": 0.20882321342520016,
+  "LambdaMART + Random forest (pointwise) + Neural RankNet (pairwise)": 0.2062587532126023,
+  "LambdaMART (monotone) + Random forest (pointwise) + Neural RankNet (pairwise)": 0.2065313304169347,
+  "LambdaMART + LambdaMART (monotone) + Random forest (pointwise) + Neural RankNet (pairwise)": 0.2074683078749564
+ },
+ "chosen": [
+  "LambdaMART",
+  "Neural RankNet (pairwise)"
+ ],
+ "ndcg": {
+  "mean": 0.24257448348989244,
+  "lo": 0.22004746857149954,
+  "hi": 0.2675819406016693
+ },
+ "recall": {
+  "mean": 0.37466041063525346,
+  "lo": 0.34734676887664045,
+  "hi": 0.40187382188770865
+ },
+ "mrr": {
+  "mean": 0.22213705986509366,
+  "lo": 0.19792328393399586,
+  "hi": 0.2507372496401743
+ },
+ "diff_vs_main": {
+  "mean": 0.0027564861519587826,
+  "lo": -0.0015652067522787128,
+  "hi": 0.007560975249049917
+ },
+ "diff_vs_main_recall": {
+  "mean": 0.005453547151660359,
+  "lo": 0.0001015722859600922,
+  "hi": 0.01116154027083254
+ }
+}
