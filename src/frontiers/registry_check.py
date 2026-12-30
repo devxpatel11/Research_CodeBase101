@@ -1,5 +1,6 @@
-"""External check of the gate against the French business register. NOT part of the reported results:
-it needs internet access to recherche-entreprises.api.gouv.fr (public, no key, at most 7 requests/s).
+"""External check of the gate against the French business register.
+The answers read on the date in the file are kept in data/frontiers/registry.jsonl, so "score" needs no internet. To read the register
+again, delete that file and run "fetch" (recherche-entreprises.api.gouv.fr: public, no key, at most 7 requests/s).
 
   python -m src.frontiers.registry_check fetch     # resumable; about an hour for 15,340 firms
   python -m src.frontiers.registry_check score     # writes experiments/frontiers/registry_check.json
@@ -62,10 +63,10 @@ def fetch():
 
 
 def score():
-    """Written before the register answers were seen. Closed = the register dates the closure on or before the call.
+    """Parts 1 to 4 were written before the register answers were seen. Closed = the register dates the closure on or before the call.
     A closure without a date is counted apart and never as closed. Intervals resample parent tenders."""
     from .robustness import Data, lazy, fixed, order_in_query, per_lot
-    from .metrics import ci
+    from .metrics import boot_weights, ci
     from . import gate as G
     D = Data(); d, q, y, C = D.te, D.te.q.to_numpy(), D.te.y.to_numpy(), D.companies
     r = pd.DataFrame(map(json.loads, open(STORE))).drop_duplicates("siren", keep="last").set_index("siren").reindex(C.siren.str.zfill(9))
@@ -119,6 +120,12 @@ def score():
         out["register_as_reviewer"][n] = dict(checks=ci(m(lambda x, _: per_lot(q, x[1], D.qs)), D.codes, D.W), passed=float(np.mean([ok[x[1]].mean() for x in A])),
                                               same_list=ci(m(lambda x, z: per_lot(q, x[0] != z, D.qs) == 0), D.codes, D.W), ndcg=ci(f.ndcg, D.codes, D.W), recall=ci(f.recall, D.codes, D.W),
                                               vs_strict=ci(f.ndcg, D.codes, D.W, st.ndcg), vs_no_gate=ci(f.ndcg, D.codes, D.W, no.ndcg))
+    # 5. added after parts 1 to 4 were read: do retrieved winners come back when the register answers instead of an assumption?
+    out["winners_in_top10"] = {}
+    for n, m in {"under 3 years": age < 3, "3 to 10 years": (age >= 3) & (age < 10), "over 10 years": age >= 10}.items():
+        w = m & (y == 1); from_t = pd.factorize(D.L.tender_id.to_numpy()[q[w]])[0]; W = boot_weights(from_t, D.W.shape[0])[1]
+        v = {k: np.mean([x[w] for x in z], axis=0) for k, z in (("no gate", [ten(s, gB > -9) for s in D.SC]), ("strict gate", [ten(s, gB == 1) for s in D.SC]), ("register as reviewer", [lazy(q, s, gB, ok, 10)[0] for s in D.SC]))}
+        out["winners_in_top10"][n] = dict(n=int(w.sum()), unresolved=int((gB[w] == 0).sum()), pass_by_register=int((ok & un & w).sum()), **{k: ci(x, from_t, W) for k, x in v.items()}, gain_over_strict=ci(v["register as reviewer"], from_t, W, v["strict gate"]))
     json.dump(out, open(OUT_RES / "registry_check.json", "w"), indent=1); print(json.dumps(out, indent=1))
 
 

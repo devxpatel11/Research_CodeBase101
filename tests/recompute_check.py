@@ -31,3 +31,13 @@ for n, (q, g) in enumerate(te.groupby("q", sort=False)):
             bad += not (np.isclose(np.log1p(len(h)), t, atol=1e-4) and np.isclose(np.log1p(len(h[h.cpv.str[:2] == lot.cpv[:2]]) if lot.cpv else 0), c2, atol=1e-4)
                         and np.isclose(np.log1p((h.buyer_id == lot.buyer_id).sum()), b, atol=1e-4))
 print({k: round(float(np.mean(v)), 4) for k, v in A.items()}, "feature mismatches", bad)
+
+# the older award history: fused model, naive metric, and counts from the raw history table
+ex = pd.read_parquet(D + "external_pool.parquet"); XS = np.load(D + "external_scores.npy"); h = pd.read_parquet(D + "foppa_history.parquet"); N, R = [], []
+for q, g in ex.groupby("q", sort=False).indices.items():
+    w = win[L.lot_id[q]]; c = ex.c.to_numpy()[g]; ids = cid[c]; R.append(sum(x in w for x in ids) / len(w))
+    for s in XS:                                   # mean over the five seeds, as in the paper
+        ids = cid[c[np.argsort(-s[g], kind="stable")]]
+        N.append(sum(1 / math.log2(i + 2) for i, x in enumerate(ids[:10]) if x in w) / sum(1 / math.log2(i + 2) for i in range(min(10, len(w)))))
+t = L.iloc[ex.q.unique()][["lot_id", "pub"]].merge(aw, on="lot_id"); first = W.groupby("company_id").award.min(); new = t.company_id.map(first) >= t["pub"]
+print({"extended ndcg": round(float(np.mean(N)), 4), "extended pool recall": round(float(np.mean(R)), 4), "first-time awards": round(float(new.mean()), 4), "with older history": round(float(t.company_id[new].isin(h.company_id).mean()), 4)})

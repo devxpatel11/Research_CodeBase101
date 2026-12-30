@@ -128,3 +128,18 @@ def test_activity_labels_are_complete_and_blind():
     for f in d.glob("labels_pass*.csv"):
         x = pd.read_csv(f, dtype=str); assert sorted(x.item) == sorted(k.item) and x.label.isin(list("012U")).all()
     assert not any(w in sheet for w in ("LambdaMART", "winner", "ELIGIBLE", "REVIEW"))
+
+
+def test_older_history_predates_every_call():
+    h = pd.read_parquet(OUT_DATA / "foppa_history.parquet"); t = pd.read_parquet(OUT_DATA / "tenders.parquet")
+    assert h.year.between(2010, 2020).all() and t["pub"].min() > pd.Timestamp("2020-12-31") and (h.n > 0).all()
+    assert h.company_id.isin(pd.read_parquet(OUT_DATA / "companies.parquet").company_id).all()
+
+
+def test_older_history_counts_match_a_plain_sum():
+    from src.frontiers.external_history import History
+    from src.frontiers.ledger import World
+    w = World(); L = History(w); h = L.h.assign(c=L.c); q = int(np.flatnonzero([len(x) == 5 for x in w.cpv])[-1]); f = L.score(q)
+    for k in (2, 5):
+        x = h[h.cpv.str[:k] == w.cpv[q][:k]].groupby("c").n.sum()
+        assert np.array_equal(np.flatnonzero(f[f"x_cat{k}"]), x.index) and np.allclose(f[f"x_cat{k}"][x.index], x)
