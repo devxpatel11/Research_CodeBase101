@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository."
+title: "Supplier ranking when eligibility is uncertain: code and results"
+authors:
+  - family-names: Patel
+    given-names: Dev Arpit
+  - family-names: Asnani
+    given-names: Lakshya
+  - family-names: Mehta
+    given-names: Ansh Hemal
+  - family-names: Gopal
+    given-names: Jagadeesh
+repository-code: "https://github.com/devxpatel11/Research_CodeBase101"
+license: MIT

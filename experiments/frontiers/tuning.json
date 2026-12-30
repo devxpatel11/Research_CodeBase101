@@ -1,0 +1,1033 @@
+{
+ "best": {
+  "LambdaMART": {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.21007037477132331,
+   "rounds": 262
+  },
+  "LambdaMART (monotone)": {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 10.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.2064362224634044,
+   "rounds": 534
+  },
+  "Random forest (pointwise)": {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 20,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.1999591589414304
+  },
+  "Linear RankNet (pairwise)": {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.00022922166711328952
+   },
+   "val_ndcg10": 0.17436852915923726
+  },
+  "Logistic regression (pointwise)": {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.014679485042721074
+   },
+   "val_ndcg10": 0.17472944950688588
+  }
+ },
+ "log": [
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 10.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.2057052644576837,
+   "rounds": 192
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 10.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.2027438681974772,
+   "rounds": 241
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 16,
+    "min_samples_leaf": 5,
+    "max_features": 0.5
+   },
+   "val_ndcg10": 0.19706142711606006
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.00022922166711328952
+   },
+   "val_ndcg10": 0.17436852915923726
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.00022922166711328952
+   },
+   "val_ndcg10": 0.17267254476633473
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.20932530027227783,
+   "rounds": 201
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.2031652266312016,
+   "rounds": 177
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 6,
+    "min_samples_leaf": 5,
+    "max_features": 0.8
+   },
+   "val_ndcg10": 0.19211706402212178
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.22992509055725158
+   },
+   "val_ndcg10": 0.16801047262126065
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.22992509055725158
+   },
+   "val_ndcg10": 0.17263258859863165
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.2056892525061853,
+   "rounds": 364
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20488301648452464,
+   "rounds": 493
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.5
+   },
+   "val_ndcg10": 0.19437828347166608
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 5.6318036127668245
+   },
+   "val_ndcg10": 0.16799875911880788
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 5.6318036127668245
+   },
+   "val_ndcg10": 0.1726053029773421
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 10.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7
+   },
+   "val_ndcg10": 0.2092244366764885,
+   "rounds": 464
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 10.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.2064362224634044,
+   "rounds": 534
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.19785353918606216
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.0009263564227233814
+   },
+   "val_ndcg10": 0.17433888244419277
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.0009263564227233814
+   },
+   "val_ndcg10": 0.1746731842332691
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7
+   },
+   "val_ndcg10": 0.20594072574657574,
+   "rounds": 118
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 7,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20565907870751746,
+   "rounds": 129
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 16,
+    "min_samples_leaf": 20,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.19980092196439905
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.6970076305466804
+   },
+   "val_ndcg10": 0.16799875911880788
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.6970076305466804
+   },
+   "val_ndcg10": 0.17256817601331595
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.20812530965794027,
+   "rounds": 159
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.2014929925636979,
+   "rounds": 195
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 20,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.1999591589414304
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.014679485042721074
+   },
+   "val_ndcg10": 0.16790284353427068
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.014679485042721074
+   },
+   "val_ndcg10": 0.17472944950688588
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.20660702206603657,
+   "rounds": 81
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 200,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.2018515584692032,
+   "rounds": 75
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 100,
+    "max_features": 0.8
+   },
+   "val_ndcg10": 0.19991995297016993
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.13070106279066931
+   },
+   "val_ndcg10": 0.1679453806753828
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.13070106279066931
+   },
+   "val_ndcg10": 0.17302068949162852
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.2042370994812608,
+   "rounds": 103
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 63,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 0.0,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20429647429029635,
+   "rounds": 119
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 20,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.1999591589414304
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.26493822342228435
+   },
+   "val_ndcg10": 0.16799438138105965
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.26493822342228435
+   },
+   "val_ndcg10": 0.17267018945332224
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.21007037477132331,
+   "rounds": 262
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.03,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20297538920114944,
+   "rounds": 305
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 6,
+    "min_samples_leaf": 5,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.19261514684768535
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 2.2011917942017054
+   },
+   "val_ndcg10": 0.16799875911880788
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 2.2011917942017054
+   },
+   "val_ndcg10": 0.1726159025730092
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7
+   },
+   "val_ndcg10": 0.2088336147953334,
+   "rounds": 107
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 500,
+    "lambda_l2": 1.0,
+    "feature_fraction": 0.6,
+    "bagging_fraction": 0.7,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20545690943316416,
+   "rounds": 122
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.8
+   },
+   "val_ndcg10": 0.19284990536954508
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.5119599681990563
+   },
+   "val_ndcg10": 0.16799875911880788
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.5119599681990563
+   },
+   "val_ndcg10": 0.1725862804944228
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 1.0
+   },
+   "val_ndcg10": 0.20831326583488113,
+   "rounds": 154
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 31,
+    "learning_rate": 0.05,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 1.0,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 1.0,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20419477237177042,
+   "rounds": 230
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 10,
+    "min_samples_leaf": 5,
+    "max_features": 0.3
+   },
+   "val_ndcg10": 0.19785353918606216
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 5.710586380306293
+   },
+   "val_ndcg10": 0.16799875911880788
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 5.710586380306293
+   },
+   "val_ndcg10": 0.1726053029773421
+  },
+  {
+   "model": "LambdaMART",
+   "cfg": {
+    "num_leaves": 15,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 0.0,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 0.7
+   },
+   "val_ndcg10": 0.20559633767276148,
+   "rounds": 117
+  },
+  {
+   "model": "LambdaMART (monotone)",
+   "cfg": {
+    "num_leaves": 15,
+    "learning_rate": 0.1,
+    "min_data_in_leaf": 50,
+    "lambda_l2": 0.0,
+    "feature_fraction": 1.0,
+    "bagging_fraction": 0.7,
+    "monotone_constraints": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ]
+   },
+   "val_ndcg10": 0.20273025721199625,
+   "rounds": 136
+  },
+  {
+   "model": "Random forest (pointwise)",
+   "cfg": {
+    "max_depth": 16,
+    "min_samples_leaf": 5,
+    "max_features": 0.8
+   },
+   "val_ndcg10": 0.19453655011478022
+  },
+  {
+   "model": "Linear RankNet (pairwise)",
+   "cfg": {
+    "C": 0.020097937013251216
+   },
+   "val_ndcg10": 0.16783119168542063
+  },
+  {
+   "model": "Logistic regression (pointwise)",
+   "cfg": {
+    "C": 0.020097937013251216
+   },
+   "val_ndcg10": 0.17444754312006772
+  }
+ ]
+}

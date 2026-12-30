@@ -43,3 +43,16 @@ src/utils/test_fresh_page.py
 # Local nested checkout used only to publish this repository
 figures/Research_CodeBase101/
 deliverables/README.md
+
+# Large intermediates rebuilt by src.frontiers.run_all
+data/frontiers/*.npy
+data/frontiers/*.npz
+data/frontiers/*pool*.parquet
+data/frontiers/boe/pools.parquet
+data/frontiers/registry.jsonl
+data/frontiers/annotation/
+figures/frontiers/*.tif
+
+.cache/
+.pytest_cache/
+__pycache__/

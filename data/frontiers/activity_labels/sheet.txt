@@ -1,0 +1,1006 @@
+## 00 [Matériel d'imagerie échographique, ultrasonore et Doppler] Echographes ultraportables polyvalents cardiovasculaires || Rc
+00a LABORATOIRES COLOPLAST | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+00b RH STRATEGY | Formation continue d'adultes
+00c SOCIETE FRANCAISE DE PROTECTION JURIDIQUE | Autres assurances
+00d 2C COURTAGE | Activités des agents et courtiers d'assurances
+00e GROSSERON | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+00f GIP FORMATION CONTINUE ET INSERTION PROF | Formation continue d'adultes
+00g BOSTON SCIENTIFIC | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+00h SONOSCANNER | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+00i CAP MAREE ATLANTIQUE | Commerce de gros (commerce interentreprises) de poissons, crustacés et mollusques
+00j IMMO AVOXA 44 | Location de terrains et d'autres biens immobiliers
+00k SYSCO FRANCE SAS | Commerce de gros (commerce interentreprises) de produits surgelés
+00l SERENYS | Transports routiers de fret de proximité
+00m DENTSPLY SIRONA FRANCE | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+00n GC ORTHODONTICS EUROPE GMBH | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+00o HENRY SCHEIN FRANCE SCA | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+00p SALADE 2 FRUITS | Commerce de gros (commerce interentreprises) de fruits et légumes
+## 01 [Matériel et fournitures informatiques] SAN || L'hôpital dispose actuellement d'une baie Pure Storage unique supportant l'ensemble de ses opérations et souhaite la redonder et l'étendre pour disposer d'une infrastructure de secours. Fin de déploiement en décembre 2023
+01a APX INTEGRATION | Conseil en systèmes et logiciels informatiques
+01b R D M VIDEO | Commerce de gros (commerce interentreprises) d'appareils électroménagers
+01c ENTELA | Commerce de détail de matériels de télécommunication en magasin spécialisé
+01d LAYER BUREAUTIQUE ET INFORMATIQUE | Gestion d'installations informatiques
+01e ASSOCIATION ENTRAIDE EMPLOI | Autres activités de soutien aux entreprises n.c.a.
+01f RESEAUX & CABLAGES INFORMATIQUES | Gestion d'installations informatiques
+01g NET RAM | Commerce de détail d'ordinateurs, d'unités périphériques et de logiciels en magasin spécia
+01h ALTO ENGINEERING | Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques pé
+01i SOCIETE VITRYATE ELECTRIQUE | Travaux d'installation électrique dans tous locaux
+01j OCEANE CONSULTING IS | Conseil en systèmes et logiciels informatiques
+01k XIPHOS PROTECTION RAPPROCHEE | Activités de sécurité privée
+01l G.M.E.S BUGBUSTERS | Conseil en systèmes et logiciels informatiques
+01m ONEPOINT | Conseil en systèmes et logiciels informatiques
+01n LA MEDNUM | Conseil en systèmes et logiciels informatiques
+01o H.D.A. BOURGOGNE | Désinfection, désinsectisation, dératisation
+01p MIND TECHNOLOGIES | Conseil en systèmes et logiciels informatiques
+01q ADEO INFORMATIQUE | Conseil en systèmes et logiciels informatiques
+01r IRIZ CONSULTING | Conseil en systèmes et logiciels informatiques
+01s ANTILLES DIFFUSION INFORMATIQUE | Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques pé
+## 02 [Services de massage] Massage Shiatsu assis pour le Centre Hospitalier de Fismes || Massage Shiatsu assis pour le Centre Hospitalier de Fismes. L'accord-cadre est mono-attributaire et conclu sans minimum mais avec un maximum. Le montant annuel maximum ne pourra excéder 300 % du montant déterminé par l'application des prix unitaires aux quanti
+02a MAJ | Location et location-bail d'autres biens personnels et domestiques
+02b SHIATSU T.A.O | Autres activités récréatives et de loisirs
+02c AB DENTAL | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+02d REIMS NETTOYAGE | Nettoyage courant des bâtiments
+02e HENRY SCHEIN FRANCE SCA | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+02f  | Coiffure
+02g  | Enseignement de disciplines sportives et d'activités de loisirs
+02h AZ NETTOYAGE | Nettoyage courant des bâtiments
+02i KOMET FRANCE | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+02j DENTSPLY SIRONA FRANCE | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+02k ELIS SERVICES | Activités des sièges sociaux
+02l EVEIL DES SENS | Entretien corporel
+02m BC PROPRETE SERVICES | Nettoyage courant des bâtiments
+02n GC ORTHODONTICS EUROPE GMBH | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+02o ANTILLES TRAVAUX SOUS-MARINS | Construction d'ouvrages maritimes et fluviaux
+02p RICOM | Activités des sièges sociaux
+02q KOESIO CORPORATE IT | Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques pé
+02r LE CENTRE DE JONCHERY | Activités des sièges sociaux
+02s ASS LORRAINE FORMAT.RECHER.ACTION SOCIAL | Autres enseignements
+## 03 [] Transports de produits sanguins labiles, échantillons biologiques ou toxicologiques, cellules souches et prestations de courses diverses || Transports de produits sanguins labiles, échantillons biologiques ou toxicologiques, cellules souches et prestations de courses diverses
+03a COORDINATION SANTE SECURITE | Activités spécialisées, scientifiques et techniques diverses
+03b MELUN VAL DE SEINE AMENAGEMENT | Activités spécialisées, scientifiques et techniques diverses
+03c VAL D OISE TRAVAUX PUBLICS | Construction de réseaux pour fluides
+03d OCITO PROPRETE ET PAYSAGES | Nettoyage courant des bâtiments
+03e ORANGE BUSINESS SERVICES | Conseil en systèmes et logiciels informatiques
+03f GEOS | Activités spécialisées, scientifiques et techniques diverses
+03g TRANSPORT SCIENTIFIQUE MEDICAL | Transports routiers de fret de proximité
+03h COURSES TRAVEL SERVICES | Autres activités de poste et de courrier
+03i LIBRAIRIE EMLS | Commerce de gros (commerce interentreprises) d'autres biens domestiques
+03j ATS SANTE | Affrètement et organisation des transports
+03k HAUTS-DE-SEINE HABITAT - OPH | Location de logements
+03l SERENYS | Transports routiers de fret de proximité
+03m OPAC VAL D OISE HABITAT | Location de logements
+03n EXPOTRANS | Autres transports routiers de voyageurs
+03o OLICARS | Autres transports routiers de voyageurs
+03p FRANCE COLIS SANTE | Transports routiers de fret interurbains
+03q S.MIXTE OUVERT VAL D'OISE NUMERIQUE | Administration publique générale
+03r EMBAL MAG | Commerce de gros (commerce interentreprises) d'autres produits intermédiaires
+03s ADTS | Transports de voyageurs par taxis
+03t @ GLOBE EXPRESS 2 DIS | Transports routiers de fret interurbains
+03u KEOLIS CIF | Transports routiers réguliers de voyageurs
+## 04 [Services de nettoyage] nettoyage des locaux || nettoyage des locaux
+04a OME | Travaux de maçonnerie générale et gros œuvre de bâtiment
+04b MIDI-PYRENEES AQUITAINE NETTOYAGE | Autres activités de nettoyage des bâtiments et nettoyage industriel
+04c REALISATION ENTRETIEN RENOVATION | Travaux de plâtrerie
+04d BTB GENIE ELECTRIQUE & SERVICES | Travaux d'installation électrique dans tous locaux
+04e HEXA NET | Nettoyage courant des bâtiments
+04f SAMSIC II | Nettoyage courant des bâtiments
+04g DERICHEBOURG PROPRETE | Nettoyage courant des bâtiments
+04h ARC EN CIEL GRAND EST | Nettoyage courant des bâtiments
+04i LUSTRAL | Nettoyage courant des bâtiments
+04j ONET SERVICES | Nettoyage courant des bâtiments
+04k  | Activité des médecins généralistes
+04l ATALIAN PROPRETE | Nettoyage courant des bâtiments
+04m LA PYRENEENNE DE NETTOYAGE | Nettoyage courant des bâtiments
+04n SOCIETE ENTRETIEN NETTOYAGE INDUSTRIEL | Activités des sièges sociaux
+## 05 [Travaux d'aménagement du terrain] Secteur CAUDRY - VRD || travaux de VRD
+05a NATURE ENVIRONNEMENT | Activités de soutien aux cultures
+05b PINSON PAYSAGE NORD | Services d'aménagement paysager
+05c SAIREL | Travaux d'installation d'équipements thermiques et de climatisation
+05d STE D'ENTRETIEN ET DE RESTAURATION DU PATRIMOINE ET DE L'ENV | Services d'aménagement paysager
+05e RAMOS CONSTRUCTIONS | Construction d'autres bâtiments
+05f SAS ENTREPRISE HACHE DECOR | Travaux de peinture et vitrerie
+05g  | Autres services de réservation et activités connexes
+05h NPV LECLERCQ | Travaux de peinture et vitrerie
+05i SOC RUDANT ET FILS | Travaux de revêtement des sols et des murs
+05j COLAS FRANCE | Construction de routes et autoroutes
+05k S.A PEROL | Travaux d'installation électrique dans tous locaux
+05l ETS GENTILE | Travaux de revêtement des sols et des murs
+05m ACCO-LAURAGAIS | Activités de soutien aux cultures
+05n ETABLISSEMENTS STNI | Activités des sièges sociaux
+05o ACTIFOREST | Services de soutien à l'exploitation forestière
+05p ASSOCIATION FOOTBALL CLUB GTOI | Activités de clubs de sports
+05q TPRN | Travaux de terrassement courants et travaux préparatoires
+## 06 [Travaux de menuiserie] Construction d'un groupe scolaire élémentaire et périscolaire Lot 10 menuiseries int. bois / mobilier || Menuiseries Intérieures Bois/ Mobilier
+06a COMMUNE DE LODEVE | Administration publique générale
+06b SAS HIRTH | Travaux de menuiserie métallique et serrurerie
+06c LES MENUISIERS DU RHONE | Travaux de menuiserie bois et PVC
+06d MENUISERIE CARDINAL | Travaux de menuiserie bois et PVC
+06e FLIGITTER DISTRIBUTION | Travaux de menuiserie bois et PVC
+06f SYNDICAT MIXTE D'ALIMENTATION EN EAU POTABLE DU GAILLACOIS | Captage, traitement et distribution d'eau
+06g TERRITOIRE | Travaux de menuiserie métallique et serrurerie
+06h BR | Travaux de menuiserie bois et PVC
+06i SINGER PARQUETS | Travaux de menuiserie bois et PVC
+06j ENTREPRISE JOB AGGLO | Autres travaux spécialisés de construction
+06k MENUISERIE LINGELSER | Travaux de menuiserie bois et PVC
+06l SIBOLD SUCCESSEURS SAS | Travaux de menuiserie bois et PVC
+06m METALOBIL | Activités spécialisées de design
+06n SUD EST MENUISERIE | Travaux de menuiserie bois et PVC
+06o HP FERMETURES & MENUISERIES | Travaux de menuiserie bois et PVC
+06p ESCAL.MENUISERIE | Travaux de menuiserie bois et PVC
+06q MENUISERIE PIERRE KLEINHENNY SA | Travaux de menuiserie bois et PVC
+06r J S AMENAGEMENTS | Travaux de plâtrerie
+06s ELIEZ | Travaux de plâtrerie
+06t LANG ET FILS | Travaux de menuiserie bois et PVC
+## 07 [Gilets pare-balles] Lot no4 : Acquisition et livraison de gilets pare-balles pour la police municipale || Lot no4 : Acquisition et livraison de gilets pare-balles pour la police municipale
+07a POINT VERT SERVICES | Services d'aménagement paysager
+07b BCM PROTECTION | Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le 
+07c MMF PROTECTION ET SECURITE | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+07d RIVOLIER PERE ET FS ARMURERIE | Commerce de gros (commerce interentreprises) d'autres biens domestiques
+07e L'ADAPT | Aide par le travail
+07f RG FRANCE | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+07g SEINE NORMANDIE MAINTENANCE SERVICE | Travaux d'installation électrique dans tous locaux
+07h COMMUNE DE TERGNIER | Administration publique générale
+07i ROC ENERGY | Travaux d'installation électrique dans tous locaux
+07j IB ELEC | Travaux d'installation électrique dans tous locaux
+07k DETECFEU | Travaux d'installation électrique dans tous locaux
+07l AMBU SARL | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+07m MARCK & BALSAN | Autres intermédiaires du commerce en produits divers
+07n ONET PROPRETE ET FACILITY SERVICES | Travaux d'installation électrique dans tous locaux
+07o GYRARD ELEC | Travaux d'installation électrique dans tous locaux
+07p SARL BOY | Commerce de détail d'articles de sport en magasin spécialisé
+## 08 [Produits de nettoyage et produits à polir] Crème à récurer || Crème à récurer
+08a COOPERATIVE VETERINAIRE DE L'OUEST | Centrales d'achat non alimentaires
+08b SANOGIA IDF | Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretie
+08c ADELYA TERRE D'HYGIENE | Commerce de gros (commerce interentreprises) d'appareils sanitaires et de produits de déco
+08d EURL LA LIBRAIRIE DES LOIS | Commerce de détail de livres en magasin spécialisé
+08e COLDIS | Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretie
+08f ORAPI HYGIENE | Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretie
+08g PLG | Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretie
+08h ALPES DETERGENTS | Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretie
+08i ORRU | Commerce de gros (commerce interentreprises) de vaisselle, verrerie et produits d'entretie
+08j SYSCO FRANCE SAS | Commerce de gros (commerce interentreprises) de produits surgelés
+08k SUD OUEST HABITAT | Construction de maisons individuelles
+## 09 [Services de crèches et garderies d'enfants] Crèche de 25 places à Atton || Crèche de 25 places à Atton
+09a DALKIA FROID SOLUTIONS | Installation de machines et équipements mécaniques
+09b LPCR GROUPE | Accueil de jeunes enfants
+09c EVANCIA | Accueil de jeunes enfants
+09d FAMILLES RURALES LES CH'ATTONS | Accueil de jeunes enfants
+09e PEOPLE AND BABY | Accueil de jeunes enfants
+09f LA MAISON BLEUE | Accueil de jeunes enfants
+09g 3D ENERGIES | Production d'électricité
+09h LPCR SARREGUEMINES | Accueil de jeunes enfants
+09i MENATEX SA | Commerce de gros (commerce interentreprises) d'appareils électroménagers
+## 10 [Travaux de maçonnerie] Maçonnerie - Agences de Mérignac / Leteich / Le Bouscat / Medoc || Nombre d'heures d'insertion minimum obligatoire : 245 heures sur 3 ans. montant Ht minimum du lot pour la durée totale du contrat : 150 0,00 EUR HT montant Ht maximum du lot pour la durée totale du contrat : 810 0,00 EUR HT
+10a SARL GIRONDE PLATRERIE MACONNERIE | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10b EIFFAGE CONSTRUCTION SUD AQUITAINE | Construction d'autres bâtiments
+10c PROX-HYDRO | Location et location-bail d'autres machines, équipements et biens matériels n.c.a.
+10d AVENIR DECONSTRUCTION | Travaux de démolition
+10e EIFFAGE CONSTRUCTION NORD AQUITAINE | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10f RONCAROLO | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10g ETERIA | Construction de maisons individuelles
+10h JUNIOR MIAGE DE BORDEAUX | Programmation informatique
+10i COBAT | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10j REBAT | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10k LIMOUSIN TRAVAUX PUBLICS | Travaux de terrassement courants et travaux préparatoires
+10l L'ARCHE OISE | Hébergement social pour handicapés mentaux et malades mentaux
+10m AMELINE BATIMENTS ET SERVICES | Travaux de menuiserie métallique et serrurerie
+10n BMP | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10o EDF HOLDING SAS | Fonds de placement et entités financières similaires
+10p ORTEC ENVIRONNEMENT | Collecte des déchets non dangereux
+10q LEON NOEL | Construction d'autres bâtiments
+10r CBRA | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10s L.M. BATIMENT | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10t SOTRAFRAN | Travaux de maçonnerie générale et gros œuvre de bâtiment
+10u DUNE CONSTRUCTIONS | Travaux de maçonnerie générale et gros œuvre de bâtiment
+## 11 [Organisation de voyages à forfait] Séjours Préhistoire, Grotte de Chauvet 3 jours 2024 || Séjour Préhistoire, Grotte de Chauvet 3 jours 2024
+11a LIGUE DE L ENSEIGNEMENT HERAULT | Autres enseignements
+11b ALACARTE VOYAGES | Activités des agences de voyage
+11c GLOBETALKER | Autres organisations fonctionnant par adhésion volontaire
+11d VERT LIMOUSIN | Services d'aménagement paysager
+11e ENTREPRISE BLANLOEIL | Construction de réseaux pour fluides
+11f VTO VOYAGES | Activités des voyagistes
+11g VOYAGES LOISIRS ETUDES | Activités des voyagistes
+11h LES 34 | Location de terrains et d'autres biens immobiliers
+11i FITOUR | Activités des agences de voyage
+11j ARTS SPORTS ACTUALITES | Activités des voyagistes
+11k VOYAGES RUBAN BLEU | Activités des sièges sociaux
+11l UCPA SPORT VACANCES | Autres activités liées au sport
+11m VERDIE AGENCE | Activités des agences de voyage
+11n COMMUNE DE POLIGNY | Administration publique générale
+11o REGARDS | Hébergement touristique et autre hébergement de courte durée
+## 12 [Services de transport routier public] Collège, lycée et écoles de CONFOLENS, écoles de BRILLAC et LESSAC, écolesd'ETAGNAC et SAULGOND || Exécution de services de transports scolaires sur le territoire de la Charente, à compter de la rentrée scolaire 2023/2024
+12a ISPE BAT | Travaux d'isolation
+12b #PARISESTMARNE&BOIS | Administration publique générale
+12c TRANSDEV POITOU-CHARENTES | Autres transports routiers de voyageurs
+12d SARL EUROP VOYAGES 87 | Transports routiers réguliers de voyageurs
+12e PERIGORD VOYAGES | Transports routiers réguliers de voyageurs
+12f P & G MALICHIER | Autres transports routiers de voyageurs
+12g LCB VOYAGES | Transports routiers réguliers de voyageurs
+12h TAXIS ET NAVETTES AEROPORTS DOUA | Transports de voyageurs par taxis
+12i VOYAGES REY | Autres transports routiers de voyageurs
+12j TITI FLORIS | Transports urbains et suburbains de voyageurs
+12k TRANSDEV NORMANDIE INTERURBAIN | Transports routiers réguliers de voyageurs
+12l SOCIETE CHEZE ET FILS VOYAGES CHEZE | Transports routiers réguliers de voyageurs
+12m CARS THORIN | Transports routiers réguliers de voyageurs
+12n EIFFAGE ENERGIE SYSTEMES - SERVICES IDF | Travaux d'installation d'équipements thermiques et de climatisation
+12o KEOLIS NORMANDIE SEINE | Transports routiers réguliers de voyageurs
+## 13 [Services de réparation et d'entretien d'installations d'extinction d'incendie] Sécurité incendie (IDF) || Contrat de vérification préventive et de maintenance corrective des équipements de prévention et de sécurité incendie présents dans les immeubles d'habitat collectif.
+13a FOURNITURES ET REPARATIONS AUTOMOBILES ET INDUSTRIELLES | Commerce de détail d'équipements automobiles
+13b CHUBB FRANCE | Fabrication d'autres matériels électriques
+13c EUROFEU SECURITE | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+13d RECKITT BENCKISER FRANCE | Fabrication de savons, détergents et produits d'entretien
+13e ESSEMES SERVICES | Travaux d'installation d'équipements thermiques et de climatisation
+13f SIEMENS S.A.S | Fabrication d'équipements de communication
+13g AZUREENNE D INCENDIE | Activités liées aux systèmes de sécurité
+13h SOCIETE D'ETUDES ET DE REALISATION D'INSTALLATIONS DE SECURI | Ingénierie, études techniques
+13i SPIE FACILITIES | Travaux d'installation électrique dans tous locaux
+13j LA DETECTION ELECTRONIQUE FRANCAISE | Fabrication d'équipements de communication
+13k SCE DEPARTEMENTAL INCENDIE ET SECOURS | Services du feu et de secours
+## 14 [Volaille fraîche] Volaille fraîche || Découpes poulet, dinde, lapin, canard
+14a POMONA EPISAVEURS | Commerce de gros (commerce interentreprises) alimentaire non spécialisé
+14b PRO A PRO DISTRIBUTION EXPORT | Commerce de gros (commerce interentreprises) alimentaire spécialisé divers
+14c SYSCO FRANCE SAS | Commerce de gros (commerce interentreprises) de produits surgelés
+14d FANES | Location de terrains et d'autres biens immobiliers
+14e ETABLISSEMENTS BOURDICAUD | Commerce de gros (commerce interentreprises) de volailles et gibier
+14f BLASON D'OR SAS | Transformation et conservation de la viande de boucherie
+14g SOCIETE DE DISTRIBUTION AVICOLE | Commerce de gros (commerce interentreprises) de volailles et gibier
+14h SYNDICAT MIXTE DE TRAITEMENT DES DECHETS DES MICROREGIONS SU | Traitement et élimination des déchets non dangereux
+14i POMONA | Commerce de gros (commerce interentreprises) de fruits et légumes
+14j FEDERATION ADMR 54 | Aide à domicile
+## 15 [Services liés aux déchets et aux ordures] Collecte, transport, recyclage et valorisation des déchets recyclables || Lot 5: Collecte, transport, recyclage et valorisation des déchets recyclables issus des activités de bureaux de l'INSA Lyon
+15a SITA LYON | Collecte des déchets non dangereux
+15b CTSP CENTRE | Collecte des déchets non dangereux
+15c LEGO NETT 3000 | Nettoyage courant des bâtiments
+15d SUEZ ORGANIQUE | Ingénierie, études techniques
+15e DELAUZUN | Collecte des déchets non dangereux
+15f ASSOCIATION CHANGER LA VIE | Autres organisations fonctionnant par adhésion volontaire
+15g GT SERVICES ENVIRONNEMENT | Collecte des déchets non dangereux
+15h COLLECTES VALORISATION ENERGIE DECHETS - COVED | Collecte des déchets non dangereux
+15i PAPREC CRV | Collecte des déchets non dangereux
+15j  | Location de terrains et d'autres biens immobiliers
+15k  | Activités des agents et courtiers d'assurances
+15l PAUL GRANDJOUAN SOC ASSAINISSEM COLLECTE | Collecte des déchets non dangereux
+15m SEPUR | Collecte des déchets non dangereux
+15n MELEZE | Collecte des déchets non dangereux
+15o SUEZ RV NORD EST | Traitement et élimination des déchets non dangereux
+15p NICOLLIN SAS | Collecte des déchets non dangereux
+15q VALBARA | Collecte des déchets non dangereux
+## 16 [Matériel pédagogique] Petit matériel froid || Le présent lot à pour objet la fourniture, livraison, l'installation et la mise en service de petit matériel froid pour les besoins des CFAR d'Avignon, de Gap et de Saint Laurent du Var.
+16a PAPETERIES PICHON | Commerce de gros (commerce interentreprises) d'autres biens domestiques
+16b ALDA | Commerce de gros (commerce interentreprises) de mobilier de bureau
+16c WMS WELLNESS MIT SYSTEM GMBH | Commerce de gros (commerce interentreprises) de meubles, de tapis et d'appareils d'éclaira
+16d FROID CUISINE INDUSTRIE | Installation de machines et équipements mécaniques
+16e PROVENCE FROID | Installation de machines et équipements mécaniques
+16f SOLUTION BOUL-PAT | Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le 
+16g ANNECY ELECTRONIQUE | Fabrication d'instrumentation scientifique et technique
+16h TECHNOCHAPE | Autres travaux spécialisés de construction
+16i SOCIETE NOUVELLE LIBRAIRIE CHARLEMAGNE | Commerce de détail de livres en magasin spécialisé
+16j PERTUIS FROID | Installation de machines et équipements mécaniques
+16k SYSTEMES DIDACTIQUES | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+16l POMONA | Commerce de gros (commerce interentreprises) de fruits et légumes
+16m SOMABO SN | Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le 
+16n SERAFEC | Réparation de machines et équipements mécaniques
+16o LACOSTE | Commerce de détail de journaux et papeterie en magasin spécialisé
+## 17 [Location d'autobus et d'autocars avec chauffeur] Dép. du Lot-et-Garonne (47) || Dép. du Lot-et-Garonne (47)
+17a FAURE-AUVERGNE | Transports routiers réguliers de voyageurs
+17b ETABLISSEMENTS GUEGAN | Travaux de menuiserie bois et PVC
+17c SOCIETE AUTOCARS PASCAL | Transports routiers réguliers de voyageurs
+17d KEOLIS CIF | Transports routiers réguliers de voyageurs
+17e FAURE CORREZE AUTOCARS | Transports routiers réguliers de voyageurs
+17f CARS NEDROMA | Transports routiers réguliers de voyageurs
+17g GRISEL | Transports routiers réguliers de voyageurs
+17h REUNIR-F.I.T.FRANCE INTERNATIONAL TRAVEL | Autres transports routiers de voyageurs
+17i CENTRE DE CULTURE OUVRIERE | Autres organisations fonctionnant par adhésion volontaire
+17j FOEHN & CO | Travaux de plâtrerie
+17k CARRE VOYAGES | Activités des agences de voyage
+## 18 [Conteneurs et poubelles de déchets] Fourniture de conteneurs roulants || Fourniture de conteneurs roulants à couvercle destinés à la collecte des ordures ménagères résiduelles, des emballages ménagers, du verre et des pièces détachées nécessaires à la maintenance de ces conteneurs ainsi que la fourniture de couvercles bleus destiné
+18a CEPECA | Construction de réseaux électriques et de télécommunications
+18b QUADRIA | Intermédiaires spécialisés dans le commerce d'autres produits spécifiques
+18c SELF VOYAGES | Activités des agences de voyage
+18d SUEZ RV NORMANDIE | Collecte des déchets non dangereux
+18e AXIMUM | Construction de routes et autoroutes
+18f COLLECTAL | Commerce de gros (commerce interentreprises) de fournitures et équipements divers pour le 
+18g SULO FRANCE | Fabrication d'emballages en matières plastiques
+18h ONYX EST | Collecte des déchets non dangereux
+18i COLLECTES VALORISATION ENERGIE DECHETS - COVED | Collecte des déchets non dangereux
+18j SEPUR | Collecte des déchets non dangereux
+18k ERLAB - NOROIT | Fabrication de matériel médico-chirurgical et dentaire
+18l STAFFMATCH FRANCE 6 | Activités des agences de travail temporaire
+18m AER | Construction de routes et autoroutes
+18n SERI | Fabrication de structures métalliques et de parties de structures
+## 19 [Mise en état d'exploitation d'installations de chauffage] VITRY-LE-FRANCOIS || sous station Vitry-le-François
+19a DALKIA | Production et distribution de vapeur et d'air conditionné
+19b SOCIETE-MISSENARD QUINT B | Travaux d'installation d'équipements thermiques et de climatisation
+19c ADAPEI-AM | Accueil ou accompagnement sans hébergement d’adultes handicapés ou de personnes âgées
+19d CRAM | Production et distribution de vapeur et d'air conditionné
+19e ENGIE ENERGIE SERVICES | Travaux d'installation d'équipements thermiques et de climatisation
+19f ASS LES AMIS DE LA DRONNE | Autres organisations fonctionnant par adhésion volontaire
+19g SPIE FACILITIES | Travaux d'installation électrique dans tous locaux
+19h 3D ENERGIES | Production d'électricité
+19i IDEX ENERGIES | Production et distribution de vapeur et d'air conditionné
+19j SOCIETE VITRYATE ELECTRIQUE | Travaux d'installation électrique dans tous locaux
+## 20 [Services de formation] Lot 4 formations en droit, fiscalité, finances, ressources humaines et à destination des élus pour les Hauts-de-France et la Normandie || Lot 4 formations en droit, fiscalité, finances, ressources humaines et à destination des élus pour les Hauts-de-France et la Normandie
+20a CHAMBRE DE COMMERCE ET D'INDUSTRIE DE REGION HAUTS-DE-FRANCE | Activités des organisations patronales et consulaires
+20b POP SCHOOL | Formation continue d'adultes
+20c AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULT | Formation continue d'adultes
+20d AFTRAL DEVELOPPEMENT | Activités des sociétés holding
+20e SOCIETE NOUVELLE CATALYS | Conseil pour les affaires et autres conseils de gestion
+20f EPSILON FORMATION | Formation continue d'adultes
+20g EFE FORMATION | Formation continue d'adultes
+20h VANDENBULCKE | Commerce de gros (commerce interentreprises) de produits surgelés
+20i AFEC | Formation continue d'adultes
+20j AFPA ACCES A L' EMPLOI | Formation continue d'adultes
+20k AFPA ENTREPRISES | Formation continue d'adultes
+20l GOUJON BUREAU | Commerce de gros (commerce interentreprises) de mobilier de bureau
+20m ENTREPRISE MARTIN SA | Travaux de couverture par éléments
+20n SECURIPREV EURL | Formation continue d'adultes
+20o MAJ | Location et location-bail d'autres biens personnels et domestiques
+20p AEGIST CONSEIL | Conseil pour les affaires et autres conseils de gestion
+20q LOQUENDI | Formation continue d'adultes
+20r CHARCUTERIE DEMI GROS GERARD DANIEL | Préparation industrielle de produits à base de viande
+20s REGIONALE LOCATION ET SERVICES TEXTILES | Location et location-bail d'autres biens personnels et domestiques
+20t OFFICE PUBLIC DE L'HABITAT DE LA COLLECTIVITE DE CORSE-UFFIZ | Location de logements
+## 21 [Services d'impression et services connexes] Impression numérique et petite signalétique (kakémonos, bâches, panneaux, vinyles, stickers) en petits volumes (de 1 à 1000 exemplaires commandés) - Secteur Nord et Pas-d || Impression numérique et petite signalétique (kakémonos, bâches, panneaux, vinyles, stickers) en petits volumes (de 1 à 1000 exemplaires commandés) - Secteur Nord et Pas-de-Calais
+21a BOGAERT ET ASSOCIES | Conseil pour les affaires et autres conseils de gestion
+21b SAS HOTEL REPUBLIQUE | Activités des agences de publicité
+21c C2J CONSEIL | Conseil pour les affaires et autres conseils de gestion
+21d INGENIANCE | Conseil en systèmes et logiciels informatiques
+21e COMPAGNIE EUROPEENNE DE PAPETERIE | Fabrication d'articles de papeterie
+21f ATMOSPHERE SUD | Organisation de foires, salons professionnels et congrès
+21g EURASANTE | Conseil pour les affaires et autres conseils de gestion
+21h IN CONTINU ET SERVICES | Autre imprimerie (labeur)
+21i IMPRIMERIE VINCENT | Autre imprimerie (labeur)
+21j REPROCOLOR | Photocopie, préparation de documents et autres activités spécialisées de soutien de bureau
+21k LYRECO MANAGEMENT | Conseil pour les affaires et autres conseils de gestion
+21l STORYLAB | Édition de livres
+21m EVOLUPRINT | Autre imprimerie (labeur)
+21n BERTRAND DE LATOUR ET JEAN-CHRISTOPHE GIUSEPPI, SOCIETE CIVI | Autres activités de soutien aux entreprises n.c.a.
+21o PUBLITEX | Autre imprimerie (labeur)
+21p ATLANTIQUE REHABILITATION | Construction de réseaux pour fluides
+21q SOCIETE IMPRESSION DU BOULONNAIS | Autre imprimerie (labeur)
+## 22 [Fruits, légumes et produits connexes] Fruits, légumes et produits connexes || Fruits, légumes et produits connexes
+22a SYSCO FRANCE SAS | Commerce de gros (commerce interentreprises) de produits surgelés
+22b TRANSGOURMET OPERATIONS | Commerce de gros (commerce interentreprises) alimentaire non spécialisé
+22c TRANSDEV ALPES DURANCE | Transports routiers réguliers de voyageurs
+22d CADEC | Travaux de peinture et vitrerie
+22e POMONA | Commerce de gros (commerce interentreprises) de fruits et légumes
+22f SOC PARISIENNE EXPORT IMPORT REPARTITION | Commerce de gros (commerce interentreprises) de fruits et légumes
+22g POMONA EPISAVEURS | Commerce de gros (commerce interentreprises) alimentaire non spécialisé
+22h SEAFOODIA | Commerce de gros (commerce interentreprises) de produits surgelés
+22i PROVENCE PRIMEURS | Commerce de gros (commerce interentreprises) de fruits et légumes
+22j SALADE 2 FRUITS | Commerce de gros (commerce interentreprises) de fruits et légumes
+22k ETABLISSEMENT LE SAINT FRUITS LEGUMES | Commerce de gros (commerce interentreprises) de fruits et légumes
+22l SOOPRIM | Commerce de gros (commerce interentreprises) de fruits et légumes
+22m RENTOKIL INITIAL | Désinfection, désinsectisation, dératisation
+22n PRO A PRO DISTRIBUTION EXPORT | Commerce de gros (commerce interentreprises) alimentaire spécialisé divers
+## 23 [Services de mise à disposition de personnel, y compris de personnel temporaire] Prestations de service de nettoyage des locaux de l'Université Clermont Auvergne - Santé || Prestations de service de nettoyage des locaux de l'Université Clermont Auvergne - Santé
+23a SIEMENS S.A.S | Fabrication d'équipements de communication
+23b SERVICE D'IMPRESSION CASTELPONTIN - SIC | Autre imprimerie (labeur)
+23c SAMSIC | Location de terrains et d'autres biens immobiliers
+23d SECURITE INCENDIE SIA | Travaux d'installation d'équipements thermiques et de climatisation
+23e MOULIN MAURY | Meunerie
+23f ADECCO FRANCE | Activités des agences de travail temporaire
+23g AMALGAME | Ingénierie, études techniques
+23h REGARDS | Hébergement touristique et autre hébergement de courte durée
+23i SIOULE SANCY INCENDIE | Activités liées aux systèmes de sécurité
+23j P CONSEIL | Autre imprimerie (labeur)
+23k AUVERGNE ENTRETIEN ROUTIER -A.E.R. | Ingénierie, études techniques
+23l CHUBB FRANCE | Fabrication d'autres matériels électriques
+23m HUM@N FUSION | Activités des agences de travail temporaire
+23n MANPOWER FRANCE | Activités des agences de travail temporaire
+23o SYNERGIE | Activités des agences de travail temporaire
+23p CRIT | Activités des agences de travail temporaire
+## 24 [Système de contrôle des accès] Territoire Tours || Fourniture et pose de matériels divers d'interphone et de contrôle d'accès en remplacement ou réparation
+24a TEKNIC ELEC UNION | Travaux d'installation électrique dans tous locaux
+24b GENICLIME SUD-OUEST | Travaux d'installation d'équipements thermiques et de climatisation
+24c VEOLIA EAU - COMPAGNIE GENERALE DES EAUX | Captage, traitement et distribution d'eau
+24d EIFFAGE ENERGIE SYSTEMES - CLEVIA NORD | Travaux d'installation d'équipements thermiques et de climatisation
+24e SNEF | Travaux d'installation électrique dans tous locaux
+24f AQUITAINE TRAVAUX RIVIERES | Services de soutien à l'exploitation forestière
+24g SEINE NORMANDIE MAINTENANCE SERVICE | Travaux d'installation électrique dans tous locaux
+24h FOUSSIER | Commerce de gros (commerce interentreprises) de quincaillerie
+24i CHATEAU D'EAU | Commerce de gros (commerce interentreprises) de boissons
+24j ASV TECH | Activités liées aux systèmes de sécurité
+24k EIFFAGE ENERGIE SYSTEMES - SUD OUEST | Travaux d'installation électrique dans tous locaux
+24l EDETEL SYSTEMS | Installation d'équipements électriques, de matériels électroniques et optiques ou d'autres
+24m SOVEC ENTREPRISES | Travaux d'installation électrique dans tous locaux
+## 25 [Services d'audit] Accord-cadre pour une mission de diagnostics techniques sur le patrimoine immobilier d'AxentiaHauts de France || ACCORD-CADRE POUR UNE MISSION DE DIAGNOSTICS TECHNIQUES SUR LE PATRIMOINE IMMOBILIER D'AXENTIA SUR LA REGION DES HAUTS-DE-FRANCE
+25a GROUPE JLO | Conseil pour les affaires et autres conseils de gestion
+25b FRANCE SOLAR | Travaux d'installation électrique dans tous locaux
+25c AC ENVIRONNEMENT | Analyses, essais et inspections techniques
+25d SILICEO | Travaux d'installation électrique dans tous locaux
+25e IPH INGENIERIE | Ingénierie, études techniques
+25f ENTREPRISE GENERALE ELECTRICITE DESRAY | Travaux d'installation électrique dans tous locaux
+25g ADX GROUPE | Analyses, essais et inspections techniques
+25h CHAMBRE DE COMMERCE ET D'INDUSTRIE DE REGION HAUTS-DE-FRANCE | Activités des organisations patronales et consulaires
+25i PROJEX | Ingénierie, études techniques
+25j ETUDES ET PREVENTION BTP | Ingénierie, études techniques
+25k ACCUEIL DES VILLES FRANCAISES DE MONTIVILLIERS | Autres organisations fonctionnant par adhésion volontaire
+25l AUDIT & DIAGNOSTIC POUR L'HABITAT | Analyses, essais et inspections techniques
+25m GRANT THORNTON | Activités comptables
+25n TH CONSEIL | Conseil pour les affaires et autres conseils de gestion
+25o INGEBATI | Ingénierie, études techniques
+25p SVP TRAVAIL & ORGANISATION | Conseil pour les affaires et autres conseils de gestion
+25q ETI-DIAG | Analyses, essais et inspections techniques
+25r BUREAU VERITAS SOLUTIONS | Ingénierie, études techniques
+25s LES COTEAUX HAUTS DE GARONNE ENTREPRISE | Services d'aménagement paysager
+## 26 [Travaux de construction d'installations pour plate-formes] PLATEFORME ELEVATRICE || Plateforme élévatrice
+26a CITINEA | Travaux de maçonnerie générale et gros œuvre de bâtiment
+26b SADE - COMPAGNIE GENERALE DE TRAVAUX HYDRAULIQUES | Construction de réseaux pour fluides
+26c LARGIER TECHNOLOGIE | Travaux d'installation d'équipements thermiques et de climatisation
+26d DEMATHIEU BARD CONSTRUCTION | Construction d'autres ouvrages de génie civil n.c.a.
+26e AXEO | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+26f COLAS FRANCE | Construction de routes et autoroutes
+26g OXXO EVOLUTION | Travaux de menuiserie bois et PVC
+26h KLUBB FRANCE | Fabrication de carrosseries et remorques
+26i CHAPTARD CONSTRUCTION | Travaux de maçonnerie générale et gros œuvre de bâtiment
+26j ASCENSEUR MONTAGE SYSTEME | Autres travaux d'installation n.c.a.
+26k NCA GEOLOC | Analyses, essais et inspections techniques
+26l ARCHITECTURE AUDIO VIDEO INFORMATIQUE | Commerce de gros (commerce interentreprises) d'ordinateurs, d'équipements informatiques pé
+26m ENTREPRISE FAURIE | Construction de réseaux pour fluides
+26n SOC ARDECHOISE DE TRAVAUX PUBLICS | Construction de routes et autoroutes
+26o ABSCIS - BERTIN CONSTRUCTION | Construction d'autres bâtiments
+26p ETABLISSEMENT GONTIER | Travaux de maçonnerie générale et gros œuvre de bâtiment
+26q AUVERGNE ASCENSEURS | Autres travaux d'installation n.c.a.
+26r PREMIER'S FRANCE | Commerce de gros (commerce interentreprises) d'autres biens domestiques
+26s  | Autres travaux d'installation n.c.a.
+## 27 [Pain] Centre Hospitalier Annecy Genevois || Centre Hospitalier Annecy Genevois<br/>
+27a INSTRUMENT ET TRAITEMENT ESSAIS SUR SITE | Analyses, essais et inspections techniques
+27b BOULANGERIE SICARD | Fabrication industrielle de pain et de pâtisserie fraîche
+27c GLB INDUSTRIE 26 | Fabrication industrielle de pain et de pâtisserie fraîche
+27d ETABLISSEMENTS LAFITAU | Boulangerie et boulangerie-pâtisserie
+27e CENTRE HOSPITALIER ANNECY GENEVOIS | Activités hospitalières
+27f AU PAIN SAVOYARD | Boulangerie et boulangerie-pâtisserie
+27g SARL LETONDEUR | Activités des sièges sociaux
+27h AQUA-REAL | Commerce de détail d'articles de sport en magasin spécialisé
+27i SARL AM MAISON PAGNY | Boulangerie et boulangerie-pâtisserie
+27j AQUITAINE ISOL ENTREPRISE | Travaux d'isolation
+27k VIVENOT | Boulangerie et boulangerie-pâtisserie
+27l LE PAIN CROUSTILLANT | Boulangerie et boulangerie-pâtisserie
+27m TOUFLET BOULANGER | Fabrication industrielle de pain et de pâtisserie fraîche
+27n SA UGI PAIN | Fabrication industrielle de pain et de pâtisserie fraîche
+27o LE PETRIN DU MOULIN | Boulangerie et boulangerie-pâtisserie
+## 28 [] Réfection de l'étanchéité de la toiture avec isolant du groupe scolaire des Gonnettes || 
+28a COMMUNE DE BEUVRAGES | Administration publique générale
+28b SOPREMA ENTREPRISES | Travaux d'étanchéification
+28c GROUPE HYDROGEOTECHNIQUE | Activités des sièges sociaux
+28d COUVERTURE ISOLATION MEMBRANE ETANCHEITE | Travaux d'étanchéification
+28e SUD MENUISERIE ALUMINIUM PROFILES | Travaux de menuiserie métallique et serrurerie
+28f BASTO ETANCHEITE | Construction d'autres bâtiments
+28g PREVENTIVIA | Ingénierie, études techniques
+28h CC ARDECHE RHONE COIRON | Administration publique générale
+28i COMMUNAUTE DE COMMUNES DE MARANA GOLO | Administration publique générale
+28j LB RENOVATION | Travaux de peinture et vitrerie
+28k ENAULT BOIS | Travaux de charpente
+28l SMED | Travaux de maçonnerie générale et gros œuvre de bâtiment
+28m SIC ETANCHEITE | Travaux d'étanchéification
+28n RHONE CRUSSOL | Administration publique générale
+28o EI GROUPE | Formation continue d'adultes
+28p COMMUNE DE LA VOULTE SUR RHONE | Administration publique générale
+28q FRANCE-B | Travaux de menuiserie bois et PVC
+28r WORK AND PEOPLE | Activités des sièges sociaux
+## 29 [Services de formation professionnelle] Titre Professionnel Assistant de Vie aux Familles Et Accompagnement à La Mobilité (Permis De Conduire) Axe Innovant - (94) || Titre Professionnel Assistant de Vie aux Familles Et Accompagnement à La Mobilité (Permis De Conduire) " Axe Innovant - (94)
+29a SYNOPEE | Formation continue d'adultes
+29b ASSOFAC | Formation continue d'adultes
+29c NAIAS FORMATION | Formation continue d'adultes
+29d EVOCIME ETUDES | Activités des sièges sociaux
+29e SOFTEAM | Edition de logiciels applicatifs
+29f AFPA ACCES A L' EMPLOI | Formation continue d'adultes
+29g CFDP SAS | Fonds de placement et entités financières similaires
+29h 2LTP | Travaux de terrassement courants et travaux préparatoires
+29i LYCEE POLYVALENT M. PERRET | Enseignement secondaire général
+29j AFEC | Formation continue d'adultes
+29k WEBFORCE3 | Formation continue d'adultes
+29l AFTRAL DEVELOPPEMENT | Activités des sociétés holding
+29m I.F.C. DIS GROUPE | Formation continue d'adultes
+29n INSTITUT BRETON D'EDUCATION PERMANENTE | Formation continue d'adultes
+29o AFPA ENTREPRISES | Formation continue d'adultes
+29p GIP FORMATION CONTINUE ET INSERTION PROFESSIONNELLE DE L'ACA | Formation continue d'adultes
+## 30 [Matériaux d'entretien routier] ARD Caen fourniture et transport de matériaux de carrière || Le présent accord-cadre a pour objet la fourniture et le transport de matériaux de carrière pour le compte du département du Calvados.
+30a TOTALENERGIES MARKETING FRANCE | Commerce de gros (commerce interentreprises) de combustibles et de produits annexes
+30b CARRIERES KLEBER MOREAU | Exploitation de gravières et sablières, extraction d’argiles et de kaolin
+30c BOLLORE ENERGY | Commerce de gros (commerce interentreprises) de combustibles et de produits annexes
+30d EURO PRESENT | Commerce de gros (commerce interentreprises) non spécialisé
+30e LEGALLAIS | Commerce de gros (commerce interentreprises) de quincaillerie
+30f LYS TOITURE SERVICE | Travaux de couverture par éléments
+30g ARCHIVES NATIONALES | Gestion des bibliothèques et des archives
+30h MASTELLOTTO | Construction de routes et autoroutes
+30i ETS DAVID DREYFUS | Démantèlement d'épaves
+30j DEPARTEMENT DU CALVADOS | Administration publique générale
+30k CARRIERES MOUSSET | Exploitation de gravières et sablières, extraction d’argiles et de kaolin
+30l TOFFOLUTTI SA | Travaux de maçonnerie générale et gros œuvre de bâtiment
+30m CARRIERE DE LA ROCHE BLAIN | Exploitation de gravières et sablières, extraction d’argiles et de kaolin
+30n COLAS FRANCE | Construction de routes et autoroutes
+30o EIFFAGE ENERGIE SYSTEMES - BASSE NORMANDIE | Travaux d'installation électrique dans tous locaux
+## 31 [Travaux de bardage] Façades Métalliques || Le lot 04 comprend notamment les prestations suivantes : - Fourniture et pose de bardages en tôles déployées jouant le rôle de garde-corps, -Réalisation de bardage à ventelles filantes horizontales ajourées, - Réalisation de bardages en sousface de plancher, -
+31a SARL DUPRIEZ NAQUART | Travaux de peinture et vitrerie
+31b RABOT DUTILLEUL CONSTRUCTION | Construction d'autres bâtiments
+31c LIMOUSIN TRAVAUX PUBLICS | Travaux de terrassement courants et travaux préparatoires
+31d RAMERY ENVELOPPE | Travaux de couverture par éléments
+31e EIFFAGE CONSTRUCTION SUD AQUITAINE | Construction d'autres bâtiments
+31f PCV 2A | Travaux d'installation d'équipements thermiques et de climatisation
+31g ABORDS | Travaux d'installation électrique dans tous locaux
+31h FACADES DES FLANDRES | Travaux de peinture et vitrerie
+31i CONCEPT 3P | Nettoyage courant des bâtiments
+31j LEON NOEL | Construction d'autres bâtiments
+31k METROPOLE CONSTRUCTION | Travaux de maçonnerie générale et gros œuvre de bâtiment
+31l ALAIN PISCIONE | Travaux de menuiserie métallique et serrurerie
+31m AVENIR DECONSTRUCTION | Travaux de démolition
+31n DFINITIONS | Travaux de peinture et vitrerie
+31o ISORE BATIMENT | Travaux d'isolation
+31p CHAPOT MECANIQUE AUTOMATISME | Activités spécialisées, scientifiques et techniques diverses
+31q SOCIETE 3.B | Restauration traditionnelle
+31r SOTRAFRAN | Travaux de maçonnerie générale et gros œuvre de bâtiment
+31s TERRITOIRE | Travaux de menuiserie métallique et serrurerie
+31t BARDAGE EXTERIEUR ISOLATION - EN ABREGE : BEI | Travaux de revêtement des sols et des murs
+## 32 [Matériels médicaux, pharmaceutiques et produits de soins personnnels] Location et achat de matériels dâeurooxygénothérapie pour les services HAD secteur Verdun Saint-Mihiel || Location et achat de matériels d'oxygénothérapie pour les services HAD secteur Verdun Saint-Mihiel
+32a CREO MEDICAL | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32b DENTSPLY SIRONA FRANCE | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32c  | Boulangerie et boulangerie-pâtisserie
+32d SERVIMED | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32e RESEAUX & CABLAGES INFORMATIQUES | Gestion d'installations informatiques
+32f HENRY SCHEIN FRANCE SCA | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32g ENTELA | Commerce de détail de matériels de télécommunication en magasin spécialisé
+32h SORETRAC | Commerce de gros (commerce interentreprises) d'autres produits intermédiaires
+32i LABORATOIRES COLOPLAST | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32j MAST DIAGNOSTIC | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32k BOIS ET PAYSAGES | Services d'aménagement paysager
+32l NOVOMEDICS FRANCE | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32m FRANCE HOPITAL | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32n CC GRAND SUD TARN ET GARONNE | Administration publique générale
+32o MEDICAL SERVICE 55 | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+32p BIOMERIEUX SA | Fabrication d'autres produits chimiques n.c.a.
+32q IMMOBILIERE CLAUDON | Administration d'immeubles et autres biens immobiliers
+32r PHAR&ACT SANTE | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+## 33 [Travaux de pose de revêtements muraux et de papiers peints] Peinture/ Revêtements Muraux Zone géographique Saint Maixent l'Ecole/Parthenay || Travaux de peinture et de revêtements muraux sur la zone géographique Saint Maixent l'Ecole/Parthenay. L'accord-cadre est conclu sans minimum et avec le montant maximum annuel suivant: 500 000 euro(s) H.T
+33a SARL DAUNAY RIMBAULT | Travaux de peinture et vitrerie
+33b CHIMIREC CENTRE EST | Collecte des déchets non dangereux
+33c GUILLET & FILS | Travaux de peinture et vitrerie
+33d LACOMBE | Travaux de peinture et vitrerie
+33e ACTION HABITAT | Travaux de revêtement des sols et des murs
+33f STAP DORDOGNE | Travaux de peinture et vitrerie
+33g ENTREPRISE FAMILIALE DE PEINTURE | Travaux de peinture et vitrerie
+33h VILLANUA | Travaux de peinture et vitrerie
+33i RENOVA BAT FRANCE | Travaux de peinture et vitrerie
+33j ETABLISSEMENTS GIRARD ANDRE SARL | Nettoyage courant des bâtiments
+33k SOC RUDANT ET FILS | Travaux de revêtement des sols et des murs
+33l LORENZI | Travaux de peinture et vitrerie
+33m ENTREPRISE JEROME | Travaux de peinture et vitrerie
+33n MS DECORATION | Travaux de peinture et vitrerie
+33o HABITATIONS DE HAUTE-PROVENCE | Location de logements
+33p GILSON | Travaux de peinture et vitrerie
+33q LA SOCIETE DES PEINTURES DU NORD | Travaux de peinture et vitrerie
+33r BC HOME RENOVATION | Travaux de peinture et vitrerie
+33s ARMONIE DECO | Travaux de peinture et vitrerie
+33t NICOLAS | Travaux de peinture et vitrerie
+33u ENTR PEINTURE REVETEMENT MODERNE | Travaux de peinture et vitrerie
+33v EURL BALBIN TECHNIC SOLS | Travaux de revêtement des sols et des murs
+## 34 [Services de nettoyage de bâtiments] Prestations d'entretien des parties communes de bâtiments d'habitations || Prestations d'entretien des parties communes de bâtiments d'habitations
+34a ENTREPRISE JOB AGGLO | Autres travaux spécialisés de construction
+34b SARL YEVENTS | Autres activités récréatives et de loisirs
+34c DECA PROPRETE CHAMPAGNE ARDENNES II | Nettoyage courant des bâtiments
+34d DERICHEBOURG PROPRETE | Nettoyage courant des bâtiments
+34e EDEN 89 | Nettoyage courant des bâtiments
+34f ONET PROPRETE ET FACILITY SERVICES | Travaux d'installation électrique dans tous locaux
+34g SAMSIC II | Nettoyage courant des bâtiments
+34h STEM PROPRETE | Nettoyage courant des bâtiments
+34i ATAO | Action sociale sans hébergement n.c.a.
+34j ATALIAN PROPRETE | Nettoyage courant des bâtiments
+34k ONET SERVICES | Nettoyage courant des bâtiments
+34l CC VEZERE-MONEDIERES-MILLESOURCES | Administration publique générale
+34m SOCIETE ENTRETIEN NETTOYAGE INDUSTRIEL | Activités des sièges sociaux
+34n ATELIER PROXIMITE PREPA TRAVAIL EMPLOI | Action sociale sans hébergement n.c.a.
+## 35 [Gainage et tubage] Villes de Gan et Jurançon || Villes de Gan et Jurançon
+35a SOVAL | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+35b BAT ENVIRONNEMENT | Travaux de maçonnerie générale et gros œuvre de bâtiment
+35c SOCIETE ARMORICAINE DE CANALISATIONS | Construction de réseaux pour fluides
+35d STIC | Travaux d'installation d'équipements thermiques et de climatisation
+35e SADE - COMPAGNIE GENERALE DE TRAVAUX HYDRAULIQUES | Construction de réseaux pour fluides
+35f PUM | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+35g SAS BAUDRY TP | Construction de routes et autoroutes
+35h FRANS BONHOMME | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+35i SARP-OSIS SUD EST | Collecte et traitement des eaux usées
+35j SUBTERRA | Construction de réseaux pour fluides
+35k ASS CENTRES SOCIO CULTURELS | Accueil de jeunes enfants
+35l BAYARD | Fabrication d'autres articles de robinetterie
+35m SAS ETCHART CONSTRUCTION | Activités des sièges sociaux
+35n SOGEA SUD OUEST HYDRAULIQUE | Construction de réseaux pour fluides
+35o COLAS FRANCE | Construction de routes et autoroutes
+35p ASKI-DA TALDEA | Activités des sièges sociaux
+35q ENVIRONNEMENT DES RESEAUX | Construction de réseaux pour fluides
+## 36 [Conteneurs et poubelles de déchets] Fourniture de petits collecteur || Le présent lot concerne la fourniture de petits collecteurs de couleurs jaunes pour déchets perforants.
+36a H. CHEVALIER | Travaux de maçonnerie générale et gros œuvre de bâtiment
+36b DOMINIQUE DUTSCHER S.A | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+36c MEDICAL RECYCLING | Traitement et élimination des déchets dangereux
+36d QUADRIA | Intermédiaires spécialisés dans le commerce d'autres produits spécifiques
+36e SUEZ RV CHARENTE LIMOUSIN | Récupération de déchets triés
+36f PROSERVE DASRI | Collecte des déchets non dangereux
+36g SERI | Fabrication de structures métalliques et de parties de structures
+36h COMMUNE DE GUICHEN | Administration publique générale
+36i AER | Construction de routes et autoroutes
+36j SULO FRANCE | Fabrication d'emballages en matières plastiques
+36k SIGNATURE | Construction de routes et autoroutes
+36l DECATHLON | Activités des sièges sociaux
+36m CEPECA | Construction de réseaux électriques et de télécommunications
+36n AMBULANCES ALPINE II | Ambulances
+36o LABELIANS | Commerce de gros (commerce interentreprises) de produits pharmaceutiques
+## 37 [Repas préparés] REpas pour la crèche || Repas pour la crèche
+37a SYSCO FRANCE SAS | Commerce de gros (commerce interentreprises) de produits surgelés
+37b CCE FRANCE | Services funéraires
+37c POMONA EPISAVEURS | Commerce de gros (commerce interentreprises) alimentaire non spécialisé
+37d PRESTANCE | Conseil pour les affaires et autres conseils de gestion
+37e ANSAMBLE | Autres services de restauration n.c.a.
+37f LA GASTRONOME TOUCH | Conseil pour les affaires et autres conseils de gestion
+37g PRO A PRO DISTRIBUTION EXPORT | Commerce de gros (commerce interentreprises) alimentaire spécialisé divers
+37h PRO A PRO | Activités des sièges sociaux
+37i DUPONT RESTAURATION | Autres services de restauration n.c.a.
+37j API RESTAURATION | Activités des sièges sociaux
+37k POMONA | Commerce de gros (commerce interentreprises) de fruits et légumes
+37l CROC LA VIE | Restauration collective sous contrat
+37m ETABLISSEMENTS DELCLOY | Travaux de peinture et vitrerie
+37n ELIOR RESTAURATION FRANCE | Autres services de restauration n.c.a.
+## 38 [Services spécialisés de transport routier de passagers] Achenheim-Lingolsheim-Ostwald-Geispolsheim-Illkirch-Graffenstaden || Services réguliers de transport scolaire pour les élèves et étudiants en situation de handicap pour Achenheim-Lingolsheim-Ostwald-Geispolsheim-Illkirch-Graffenstaden
+38a SANILEC SUD OUEST | Travaux d'installation d'eau et de gaz en tous locaux
+38b ATOUT TRANSPORT | Transports de voyageurs par taxis
+38c J.L. INTERNATIONAL | Transports routiers réguliers de voyageurs
+38d EN TOUTE MOBILITE | Autres transports routiers de voyageurs
+38e SAVAC BUS SERVICES SAS | Transports routiers réguliers de voyageurs
+38f EXPOTRANS | Autres transports routiers de voyageurs
+38g SOLIHA SAMBRE AVESNOIS | Action sociale sans hébergement n.c.a.
+38h CDEUXD | Transports de voyageurs par taxis
+38i SADAP | Transports routiers réguliers de voyageurs
+38j LES CARS BLEUS | Transports urbains et suburbains de voyageurs
+38k TRANSPORTS CANDEL | Transports routiers réguliers de voyageurs
+38l  | Transports de voyageurs par taxis
+38m DEUX PJ | Transports de voyageurs par taxis
+38n GUILBERT PROPRETE | Nettoyage courant des bâtiments
+38o CARS NEDROMA | Transports routiers réguliers de voyageurs
+38p TITI FLORIS | Transports urbains et suburbains de voyageurs
+38q MOVEO | Transports routiers réguliers de voyageurs
+38r ADANEV MOBILITES | Transports urbains et suburbains de voyageurs
+38s ADTS | Transports de voyageurs par taxis
+## 39 [Services d'architecture, d'ingénierie et de métrage] Rouvroy || Accord cadre à bons de commande mono attributaire pour une mission de détection et géoréférencement des réseaux
+39a ETNAP BET | Ingénierie, études techniques
+39b NORA - AGENCE D'ARCHITECTURE | Activités d'architecture
+39c ARTELIA | Activités des sièges sociaux
+39d 2 H ARCHITECTURE | Activités d'architecture
+39e TEAM OUEST DISTRALIS | Commerce de gros (commerce interentreprises) de produits laitiers, œufs, huiles et matière
+39f ELLIVA | Ingénierie, études techniques
+39g GEOSAT | Activité des géomètres
+39h ECONOMIE TECHNIC INGENIERIE COORDINATION | Ingénierie, études techniques
+39i BA BAT | Ingénierie, études techniques
+39j RIEDEL COMMUNICATIONS FRANCE | Autres activités de télécommunication
+39k IPH INGENIERIE | Ingénierie, études techniques
+39l ESRA BRETAGNE | Enseignement supérieur
+39m ADFL ARCHITECTURE | Activités d'architecture
+39n SODEXO SANTE MEDICO SOCIAL | Restauration collective sous contrat
+39o EOLE INGENIERIE | Ingénierie, études techniques
+39p SIPARTECH | Location et location-bail d'autres machines, équipements et biens matériels n.c.a.
+39q ADRE RESEAUX | Ingénierie, études techniques
+39r SAFEGE | Ingénierie, études techniques
+39s CABINET D'ETUDES MARC MERLIN | Ingénierie, études techniques
+## 40 [Services de formation] VENTE EN MAGASIN || VENTE EN MAGASIN
+40a ASSOFAC | Formation continue d'adultes
+40b I.F.C. DIS GROUPE | Formation continue d'adultes
+40c CAP FORMATION | Formation continue d'adultes
+40d AFPA ACCES A L' EMPLOI | Formation continue d'adultes
+40e HANAU | Activités combinées de soutien lié aux bâtiments
+40f POSITIV FORMATION | Formation continue d'adultes
+40g RISE NOW | Activités des sièges sociaux
+40h DEPARTEMENT DES ALPES MARITIMES | Administration publique générale
+40i CAAP FORMATION | Formation continue d'adultes
+40j LYCEE GENERAL ET TECHNOLOGIQUE AUGUSTE RENOIR | Enseignement secondaire général
+40k LYCEE POLYVALENT ROBERT DOISNEAU, LYCEE DES METIERS DE L'IND | Enseignement secondaire général
+40l L ET C PRIMA FORMATION | Formation continue d'adultes
+40m AFTRAL DEVELOPPEMENT | Activités des sociétés holding
+40n AGENCE NATIONALE POUR LA FORMATION PROFESSIONNELLE DES ADULT | Formation continue d'adultes
+40o AFPA ENTREPRISES | Formation continue d'adultes
+40p SANITHERMIC | Travaux d'installation d'équipements thermiques et de climatisation
+40q FL FORMATION | Formation continue d'adultes
+## 41 [Services d'abattage d'arbres] Arrondissement Ouest || Les prestations concernent la taille voire l'élagage préventif des palmiers et des feuillus présents sur les sites ainsique leur abattage éventuel pour des raisons sanitaires et/ou de sécurité.
+41a PINSON PAYSAGE | Services d'aménagement paysager
+41b SOINS MODERNES DES ARBRES | Services d'aménagement paysager
+41c CHAZAL | Services d'aménagement paysager
+41d IDVERDE | Services d'aménagement paysager
+41e ALTERNATRI 53 | Récupération de déchets triés
+41f PAYSAGE BOURBON NET CLEAN | Services d'aménagement paysager
+41g HOLTZINGER | Services d'aménagement paysager
+41h SAS SCHOTT ELAGAGE | Services d'aménagement paysager
+41i SOTRAVEER | Services d'aménagement paysager
+41j SOCIETE JEAN FREON ELAGAGE | Activités de soutien aux cultures
+41k LAERDAL MEDICAL FRANCE | Intermédiaires spécialisés dans le commerce d'autres produits spécifiques
+41l FRANCE ELAGAGE | Services d'aménagement paysager
+41m STE D'ENTRETIEN ET DE RESTAURATION DU PATRIMOINE ET DE L'ENV | Services d'aménagement paysager
+41n SAS DES RACINES AUX BRANCHES | Services d'aménagement paysager
+41o SARL AZUR JARDINS | Services d'aménagement paysager
+41p LE REGAL DES PAPILLES | Services des traiteurs
+## 42 [Services de formation professionnelle] Ressources Humaines pour responsables d'entreprises || Module de 56 heures dans la formation 'Brevet de maitrise coiffeur (449 heures)'
+42a  | Formation continue d'adultes
+42b AFPA ACCES A L' EMPLOI | Formation continue d'adultes
+42c LYCEE POLYVALENT JEHAN DE BEAUCE | Enseignement secondaire général
+42d FTTS | Travaux de menuiserie métallique et serrurerie
+42e A.C.M.FORMATION | Formation continue d'adultes
+42f MELEZE | Collecte des déchets non dangereux
+42g AFPA ENTREPRISES | Formation continue d'adultes
+42h LYCEE GENERAL TECHNOLOGIQUE G. EIFFEL | Enseignement secondaire général
+42i CEFIM (CENTRE EUROPEEN DE FORMATION INFORMATIQUE ET MULTIMED | Formation continue d'adultes
+42j CAP FORMATION | Formation continue d'adultes
+42k LYCEE POLYVALENT GUSTAVE MONOD | Enseignement secondaire général
+42l AFEC | Formation continue d'adultes
+42m  | Formation continue d'adultes
+42n CARRE TRAVAUX | Travaux de maçonnerie générale et gros œuvre de bâtiment
+42o LYCEE POLYVALENT ROBERT DOISNEAU, LYCEE DES METIERS DE L'IND | Enseignement secondaire général
+42p ASSOFAC | Formation continue d'adultes
+42q AFTRAL DEVELOPPEMENT | Activités des sociétés holding
+42r LYCEE GENERAL ET TECHNOLOGIQUE AUGUSTE RENOIR | Enseignement secondaire général
+## 43 [Services de photographie aérienne] Confection d'un modèle 3D, d'un Lidar, d'une infra-rouge et d'une orthophotographie d'été || Confection d'un modèle 3D, d'un Lidar, d'une infra-rouge et d'une orthophotographie d'été
+43a ETABLISSEMENTS GUEGAN | Travaux de menuiserie bois et PVC
+43b PENELOPE L'AGENCE | Autres activités de soutien aux entreprises n.c.a.
+43c CLAAS RESEAU AGRICOLE | Commerce de gros (commerce interentreprises) de matériel agricole
+43d PRO A PRO | Activités des sièges sociaux
+43e MOBI-FRANCE | Autres transports routiers de voyageurs
+43f PLAETEVOET SPORT ET PAYSAGES | Services d'aménagement paysager
+43g TRANSGOURMET OPERATIONS | Commerce de gros (commerce interentreprises) alimentaire non spécialisé
+43h SOC REVETEMENTS ET PEINTURE-SOREPE | Travaux de peinture et vitrerie
+43i API RESTAURATION | Activités des sièges sociaux
+43j LYRECO MANAGEMENT | Conseil pour les affaires et autres conseils de gestion
+43k MENATEX SA | Commerce de gros (commerce interentreprises) d'appareils électroménagers
+43l POMONA | Commerce de gros (commerce interentreprises) de fruits et légumes
+43m SAS JR. | Activités des sociétés holding
+43n SINTEGRA | Activité des géomètres
+43o LE MOAL & LE MOAL ARCHITECTES | Activités d'architecture
+43p EURASANTE | Conseil pour les affaires et autres conseils de gestion
+43q SARL AVOSMARQUES | Activités des agences de publicité
+43r MAGELLIUM | Programmation informatique
+## 44 [Revêtements de sol] Départements de l'Eure et de la Seine Maritime || Départements de l'Eure et de la Seine Maritime
+44a LEGALLAIS | Commerce de gros (commerce interentreprises) de quincaillerie
+44b LA MERIDIONALE DES BOIS ET MATERIAUX | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+44c BMCE | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+44d GOUGEUL AUTOCARS | Transports routiers réguliers de voyageurs
+44e LAMY ET LECOMTE | Travaux de peinture et vitrerie
+44f LES PLATRES MODERNES CLAUDE JOBIN | Travaux de plâtrerie
+44g SOCOPLAST | Commerce de gros (commerce interentreprises) d'autres produits intermédiaires
+44h AKZO NOBEL DISTRIBUTION | Commerce de gros (commerce interentreprises) d'appareils sanitaires et de produits de déco
+44i SOCIETE DE NEGOCE DE NORMANDIE | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+44j EMERAUDE VOYAGES MAUGER | Activités des agences de voyage
+44k NORMANDIE ALU | Travaux de menuiserie métallique et serrurerie
+44l REXEL FRANCE | Commerce de gros (commerce interentreprises) de matériel électrique
+44m TRANSDEV NORMANDIE INTERURBAIN | Transports routiers réguliers de voyageurs
+44n OUEST REVETEMENTS | Travaux de revêtement des sols et des murs
+44o ADWISE NETWORKS IDF | Conseil en systèmes et logiciels informatiques
+44p CENTRE HOSPITALIER NOTRE DAME DE LA MISERICORDE | Activités hospitalières
+44q AFPAC ENTREPRISE D INSERTION | Travaux de peinture et vitrerie
+44r DOCKS DE L'OISE | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+## 45 [Services d'assurances accidents et maladie] Assurance risques statutaires - Mairie Brunstatt-Didenheim || Assurance risques statutaires
+45a K RE | Activités des agents et courtiers d'assurances
+45b AXA FRANCE VIE | Assurance vie
+45c LOGE.GBM | Location de logements
+45d WILLIS TOWERS WATSON SAS | Conseil pour les affaires et autres conseils de gestion
+45e CNP ASSURANCES | Assurance vie
+45f DEUX PJ | Transports de voyageurs par taxis
+45g SARRE ET MOSELLE | Activités des agents et courtiers d'assurances
+45h PASSENAUD RECYCLAGE | Récupération de déchets triés
+45i SMACL ASSURANCES SA | Autres assurances
+45j SMACL ASSURANCES | Autres assurances
+45k WILLIS TOWERS WATSON FRANCE | Activités des agents et courtiers d'assurances
+45l RELYENS SPS | Activités des agents et courtiers d'assurances
+## 46 [Travaux d'installation d'ascenseurs] Entretien/maintenance de 37 ascenseurs de l'OPH Rouen Habitat ainsi que des travaux de modernisation et de remplacement complet || Entretien/maintenance de 37 ascenseurs de l'OPH Rouen Habitat ainsi que des travaux de modernisation et de remplacement complet
+46a KONE | Fabrication de matériel de levage et de manutention
+46b NOUVELLE SOCIETE D ASCENSEURS - NSA | Autres travaux d'installation n.c.a.
+46c SCHINDLER | Autres travaux d'installation n.c.a.
+46d OTIS | Autres travaux d'installation n.c.a.
+46e PASSENAUD RECYCLAGE | Récupération de déchets triés
+46f MANEI LIFT | Autres travaux d'installation n.c.a.
+46g COMMUNE D ORANGE | Administration publique générale
+46h THERMO ELECTRON SAS | Commerce de gros (commerce interentreprises) de composants et d'équipements électroniques 
+46i TK ELEVATOR FRANCE | Autres travaux d'installation n.c.a.
+## 47 [Matériel électrique] Lot no 1 : Matériel électrique ou électromécanique || Achat de stérilisateur de couteau, micro-ondes, cutters de table
+47a SOVAL | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+47b SARL NORRITO | Formation continue d'adultes
+47c LEGALLAIS | Commerce de gros (commerce interentreprises) de quincaillerie
+47d SONEPAR FRANCE DISTRIBUTION | Commerce de gros (commerce interentreprises) de matériel électrique
+47e GSF TREVISE | Autres activités de nettoyage des bâtiments et nettoyage industriel
+47f LANGLOIS | Commerce de gros (commerce interentreprises) de composants et d'équipements électroniques 
+47g TOTALENERGIES ELECTRICITE ET GAZ FRANCE | Commerce d'électricité
+47h CAISSE DES DEPOTS ET CONSIGNATIONS | Autres intermédiations monétaires
+47i FAITOUT | Commerce de gros (commerce interentreprises) d'autres biens domestiques
+47j DISTRIBUTION SANITAIRE CHAUFFAGE | Commerce de gros (commerce interentreprises) d'appareils sanitaires et de produits de déco
+47k ELECTRICITE DE FRANCE | Production d'électricité
+47l ODELEC SX NOLLET | Commerce de gros (commerce interentreprises) de matériel électrique
+47m REXEL FRANCE | Commerce de gros (commerce interentreprises) de matériel électrique
+## 48 [Services de nettoyage de bâtiments] CAMPUS DU HAVRE || SERVICE DE NETTOYAGE DES CAMPUS FRANCAIS DE L'ECOLE DE MANAGEMENT DE NORMANDIE CAMPUS DU HAVRE
+48a DERICHEBOURG PROPRETE | Nettoyage courant des bâtiments
+48b SOCIETE ENTRETIEN NETTOYAGE INDUSTRIEL | Activités des sièges sociaux
+48c DECA PROPRETE HAUTE NORMANDIE I | Nettoyage courant des bâtiments
+48d ARCADE NETTOYAGE | Nettoyage courant des bâtiments
+48e ATALIAN PROPRETE | Nettoyage courant des bâtiments
+48f GSF NEPTUNE | Autres activités de nettoyage des bâtiments et nettoyage industriel
+48g ATLAS SECURITE PRIVEE | Activités de sécurité privée
+48h FACILIBOT | Nettoyage courant des bâtiments
+48i L'ECLAT DU MORVAN | Nettoyage courant des bâtiments
+48j D.H RENOVATION | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+48k PEINTS GASTAUT FRERES | Travaux de peinture et vitrerie
+48l SAMSIC II | Nettoyage courant des bâtiments
+48m ONET SERVICES | Nettoyage courant des bâtiments
+48n GOLD CAR SERVICE | Transports de voyageurs par taxis
+## 49 [Services de maintenance de systèmes] Maintenance du système de contrôle d'accès de la CCI de Toulouse Haute-Garonne || Maintenance du système d'accès de la CCI de Toulouse Haute-Garonne
+49a SIEMENS S.A.S | Fabrication d'équipements de communication
+49b DALKIA | Production et distribution de vapeur et d'air conditionné
+49c EIFFAGE ENERGIE SYSTEMES - SUD OUEST | Travaux d'installation électrique dans tous locaux
+49d INEO MIDI PYRENEES LANGUEDOC ROUSSILLON ET PAR ABREVIATION I | Travaux d'installation électrique dans tous locaux
+49e SPIE FACILITIES | Travaux d'installation électrique dans tous locaux
+49f ISTA SECG | Location et location-bail d'autres machines, équipements et biens matériels n.c.a.
+49g IDEX ENERGIES | Production et distribution de vapeur et d'air conditionné
+49h SOFRIMA DISTRIBUTION | Commerce de gros (commerce interentreprises) de produits surgelés
+49i PIERRE BUSCEMI | Travaux d'installation d'eau et de gaz en tous locaux
+49j COMMUNE DE COUSSEY | Administration publique générale
+49k ELECTRICITE INDUSTRIELLE J. P. FAUCHE | Travaux d'installation électrique dans tous locaux
+49l MAINTENANCE EXPLOITATION TELEGESTION | Travaux d'installation d'équipements thermiques et de climatisation
+49m CHUBB FRANCE | Fabrication d'autres matériels électriques
+49n LA CENTRALE DES EAUX | Travaux d'installation d'eau et de gaz en tous locaux
+49o EIFFAGE ENERGIE SYSTEMES - CLEVIA NORD | Travaux d'installation d'équipements thermiques et de climatisation
+49p SEINE NORMANDIE MAINTENANCE SERVICE | Travaux d'installation électrique dans tous locaux
+49q ISERBA | Travaux d'installation d'équipements thermiques et de climatisation
+49r EIFFAGE ENERGIE SYSTEMES - FONTANIE | Travaux d'installation électrique dans tous locaux
+## 50 [Groupes électrogènes] Fourniture, installation et maintenance d'un groupe électrogène insonorisé fixe de 30 KVA pour le Centre d'incendie et de Secours d'Ocana || Marché à prix forfaitaires concernant la fourniture et installation du groupe électrogène et les Prestations de maintenance préventive pour les 4 ans Pour les prestations de maintenance curative relevant du Bordereau des Prix Unitaires, il s'agit d'un accord-c
+50a S.D.M.O. INDUSTRIES | Fabrication de moteurs, génératrices et transformateurs électriques
+50b STE D'ENTRETIEN ET DE RESTAURATION DU PATRIMOINE ET DE L'ENV | Services d'aménagement paysager
+50c NEOLER | Installation d'équipements électriques, de matériels électroniques et optiques ou d'autres
+50d AGAP'PROFESSIONNEL | Centrales d'achat alimentaires
+50e MOONGROUP | Edition de logiciels applicatifs
+50f VEOLIA ENERGIE FRANCE | Production et distribution de vapeur et d'air conditionné
+50g EURODIFROID | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+50h SECHE ECO INDUSTRIES | Traitement et élimination des déchets non dangereux
+50i  | Travaux d'installation électrique dans tous locaux
+50j SIREA HOLDING | Activités des sociétés holding
+50k EQUIP'ENERGIES | Réparation de machines et équipements mécaniques
+50l MECAVEA | Réparation d'équipements électriques
+50m SOCIETE HISTORIQUE DU PLESSIS TREVISE | Autres organisations fonctionnant par adhésion volontaire
+## 51 [Services de gestion de voyages] VOYAGE SUD GRANDE-BRETAGNE (Bristol/Oxford) || 
+51a ARISTA | Activités des agences de voyage
+51b SCP G.WEBER - M.C. VIOLON & F.JEHEL | Activités juridiques
+51c EVATOURS | Activités des voyagistes
+51d EURO MOSELLE LOISIRS | Activités des agences de voyage
+51e AUSTRAL VOYAGES | Activités des agences de voyage
+51f ALBA VOYAGES | Activités des voyagistes
+51g FONDS DE DOTATION PARIS 2024 | Autres organisations fonctionnant par adhésion volontaire
+51h CENTRE D'ACTION SOCIALE DE LA VILLE DE PARIS | Action sociale sans hébergement n.c.a.
+51i CHAMBRE DE COMMERCE ET D'INDUSTRIE LE MANS SARTHE | Activités des organisations patronales et consulaires
+51j TEP ARTOIS CHIMIE | Activités des sièges sociaux
+51k CSE MONNAIE DE PARIS | Action sociale sans hébergement n.c.a.
+51l LES MOMES TROTTEURS | Activités des voyagistes
+51m ASSOCIATION EURO VOYAGES | Activités des voyagistes
+51n LIGUE DE L ENSEIGNEMENT HERAULT | Autres enseignements
+51o GLOBETALKER | Autres organisations fonctionnant par adhésion volontaire
+51p VERDIE AGENCE | Activités des agences de voyage
+51q HAVAS VOYAGES | Activités des agences de voyage
+51r CAISSE ECOLES 20 EME ARRON PARIS | Action sociale sans hébergement n.c.a.
+51s CARRE VOYAGES | Activités des agences de voyage
+## 52 [Travaux de construction de réseaux de chauffage urbain] Travaux de génie civil - Avenue Robert Schuman || Travaux de tuyauterie - Avenue Robert Schuman
+52a MANGER BIO PAYS DE LA LOIRE | Autres organisations fonctionnant par adhésion volontaire
+52b SECRETARIAT GENERAL COMMUN DEPARTEMENTAL MAYOTTE | Administration publique générale
+52c EHTP | Construction de réseaux pour fluides
+52d E R T P | Travaux de terrassement spécialisés ou de grande masse
+52e SADE - COMPAGNIE GENERALE DE TRAVAUX HYDRAULIQUES | Construction de réseaux pour fluides
+52f AS CANA | Construction de réseaux pour fluides
+52g SOTRAVAL | Construction d'autres bâtiments
+52h SERFIM EST | Installation de structures métalliques, chaudronnées et de tuyauterie
+52i DEMATHIEU BARD CONSTRUCTION | Construction d'autres ouvrages de génie civil n.c.a.
+52j TELEREP EST | Construction de réseaux pour fluides
+52k COLAS FRANCE | Construction de routes et autoroutes
+52l COMMUNE DE MONTCEAU-LES-MINES | Administration publique générale
+## 53 [Travaux d'équipement électrique] Electricité courants fort et faible || Aménagement électrique d'un véhicule. Se reporter au CCTP du lot concerné pour plus de précisions
+53a EUROP'ELEC | Travaux d'installation électrique dans tous locaux
+53b EIFFAGE ENERGIE SYSTEMES - SUD OUEST | Travaux d'installation électrique dans tous locaux
+53c LEPAGE ELECTRONIQUE | Travaux d'installation électrique dans tous locaux
+53d  | Pâtisserie
+53e LUSTR'ELEC L E | Travaux d'installation électrique dans tous locaux
+53f CEGELEC LORRAINE ALSACE | Activités des sièges sociaux
+53g ENSIO EST | Travaux d'installation électrique dans tous locaux
+53h MEYER ISOLATION | Travaux d'installation d'équipements thermiques et de climatisation
+53i SPIE BUILDING SOLUTIONS | Travaux d'installation électrique dans tous locaux
+53j SNEF | Travaux d'installation électrique dans tous locaux
+53k BERNARD ELECTRICITE | Travaux d'installation électrique dans tous locaux
+53l G.PASTORINO HOLDING | Activités des sociétés holding
+53m JOLIVE ELEC | Travaux d'installation électrique dans tous locaux
+53n INEO PROVENCE ET COTE D AZUR | Travaux d'installation électrique dans tous locaux
+53o SOU DES ECOLES CANTINE SCOLAIRE | Autres services de restauration n.c.a.
+53p OUEST TRAVAUX PUBLICS | Travaux de terrassement courants et travaux préparatoires
+53q EIFFAGE ENERGIE SYSTEMES - ALSACE FRANCHE COMTE | Travaux d'installation électrique dans tous locaux
+## 54 [Services liés aux déchets et aux ordures] Location et rotation de bennes pour l'enlèvement des déchets des déchèteries - secteur Douaisis Agglo || Location et rotation de bennes pour l'enlèvement des déchets des déchèteries
+54a SERMACO | Récupération de déchets triés
+54b SOCIETE FORCE VAR | Récupération de déchets triés
+54c S.M.I.T | Collecte et traitement des eaux usées
+54d SYNDICAT MIXTE POUR LE RAMASSAGE ET LE TRAITEMENT DES ORDURE | Collecte des déchets non dangereux
+54e PAPREC CRV | Collecte des déchets non dangereux
+54f SUEZ ORGANIQUE | Ingénierie, études techniques
+54g BAUDELET | Collecte des déchets non dangereux
+54h SEPUR | Collecte des déchets non dangereux
+54i SERVICE ENVIRON PROPRETE VALORISATION | Traitement et élimination des déchets non dangereux
+54j SONY EUROPE B.V. | Activités des sièges sociaux
+54k SAS VARET | Transports routiers de fret de proximité
+54l TRIADIS SERVICES | Traitement et élimination des déchets dangereux
+54m COLLECTES VALORISATION ENERGIE DECHETS - COVED | Collecte des déchets non dangereux
+54n SOCIETE WIART | Collecte des déchets non dangereux
+54o SUEZ RV NORD EST | Traitement et élimination des déchets non dangereux
+54p SYNDICAT MIXTE DE COLLECTE ET DE TRAITEMENT DES ORDURES MENA | Collecte des déchets non dangereux
+54q REVIVAL | Récupération de déchets triés
+## 55 [Services traiteur] PRESTATION 'BUFFET LUNCH gamme *' - St-Etienne et environs || PRESTATION 'BUFFET LUNCH' - St-Etienne et environs - Lot réservé ESAT/EA (*) et entreprises d?insertion (**)
+55a SARL DESLYSGOURMANDS | Services des traiteurs
+55b LE CLOS DELICE | Services des traiteurs
+55c SEMA E | Services des traiteurs
+55d TOUT & BON | Restauration de type rapide
+55e DUPONT RESTAURATION | Autres services de restauration n.c.a.
+55f SOGEA SUD OUEST HYDRAULIQUE | Construction de réseaux pour fluides
+55g  | Restauration traditionnelle
+55h DEMONT JEAN YVES | Commerce de détail de viandes et de produits à base de viande en magasin spécialisé
+55i BOUCHERIE MICHEL BOHRINGER | Commerce de détail de viandes et de produits à base de viande en magasin spécialisé
+55j ALLIANCE CENTRE AUVERGNE | Commerce de gros d'équipements automobiles
+55k ETHIC TABLE | Services des traiteurs
+55l ASS GOLFEURS CHU SAINT ETIENNE | Activités de clubs de sports
+55m HOLDING DEL FORNO | Gestion de fonds
+55n ANSAMBLE | Autres services de restauration n.c.a.
+55o EUROLAM | Fabrication d'autres outillages
+55p ADAPEI DE LA LOIRE | Hébergement médicalisé pour adultes handicapés et autre hébergement médicalisé
+55q GARRAT TRAITEUR | Commerce de gros (commerce interentreprises) de produits à base de viande
+## 56 [Services prestés par les psychiatres ou les psychologues] Consultations psychologiques des étudiants sur Montpellier || Consultations psychologiques des étudiants sur Narbonne
+56a REGIE DE QUARTIERS DU CARCASSONNAIS | Action sociale sans hébergement n.c.a.
+56b  | Activités de santé humaine non classées ailleurs
+56c SARL FORCENERGIE | Travaux d'installation d'équipements thermiques et de climatisation
+56d TAXIS ET NAVETTES AEROPORTS DOUA | Transports de voyageurs par taxis
+56e REDLINN | Formation continue d'adultes
+56f  | Activités de santé humaine non classées ailleurs
+56g  | Activités de santé humaine non classées ailleurs
+56h CHRISTOPHE LEPONT | Travaux d'installation d'eau et de gaz en tous locaux
+56i ALLO PARENTS/ALLO JEUNES 34 | Autres organisations fonctionnant par adhésion volontaire
+56j ADANEV MOBILITES | Transports urbains et suburbains de voyageurs
+56k CREAFI | Formation continue d'adultes
+56l VE TP | Travaux de terrassement courants et travaux préparatoires
+56m  | Activités de santé humaine non classées ailleurs
+56n IDEAL | Action sociale sans hébergement n.c.a.
+56o ASS DEPARTEMENTALE D AIDE AUX FEMMES ET FAMILLES | Hébergement social pour adultes et familles en difficultés et autre hébergement social
+56p IRIS | Autres transports routiers de voyageurs
+56q  | Activités de santé humaine non classées ailleurs
+## 57 [Services d'assurance de biens] Assurance des dommages aux biens || Assurance des dommages aux biens
+57a  | Formation continue d'adultes
+57b ASSURANCES PILLIOT | Activités des agents et courtiers d'assurances
+57c IB CONSTRUCTION | Travaux de maçonnerie générale et gros œuvre de bâtiment
+57d AXA FRANCE IARD | Autres assurances
+57e MMA IARD | Autres assurances
+57f GROUPAMA RHONE ALPES AUVERGNE | Autres assurances
+57g GUYANET ENVIRONNEMENT | Collecte des déchets non dangereux
+57h SOCIETE ALIZES LETTRES | Activités de pré-presse
+57i SARRE ET MOSELLE | Activités des agents et courtiers d'assurances
+57j SMACL ASSURANCES | Autres assurances
+57k SMACL ASSURANCES SA | Autres assurances
+## 58 [Services de réparation et d'entretien d'installations d'extinction d'incendie] Montceau-les-Mines || Le présent marché a pour objet de faire assurer par le titulaire, sur l‘ensemble des équipements de sécurité incendie du patrimoine de l'Opac Saône et Loire ainsi que dans les résidences, foyers et locaux administratifs de l'Opac Saône et Loire, les prestation
+58a EUROFEU SECURITE | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+58b SOCIETE D'AMENAGEMENT DE TERRITOIRES | Construction d'autres ouvrages de génie civil n.c.a.
+58c ELECTRICITE INDUSTRIELLE J. P. FAUCHE | Travaux d'installation électrique dans tous locaux
+58d EIFFAGE CONSTRUCTION PAYS DE LOIRE ECPDL | Construction d'autres bâtiments
+58e J.D. ELEC | Travaux d'installation électrique dans tous locaux
+58f SPIE FACILITIES | Travaux d'installation électrique dans tous locaux
+58g SIEMENS S.A.S | Fabrication d'équipements de communication
+58h SAVPRO SOCIETE D'ACHAT DE VENTE ET DE PROTECTION | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+58i CHUBB FRANCE | Fabrication d'autres matériels électriques
+58j AZUREENNE D INCENDIE | Activités liées aux systèmes de sécurité
+58k ETUDE TECHNIQUE GENERALE | Ingénierie, études techniques
+58l LA DETECTION ELECTRONIQUE FRANCAISE | Fabrication d'équipements de communication
+## 59 [Machines-outils] Petits outillages || Petits outillages
+59a REXEL FRANCE | Commerce de gros (commerce interentreprises) de matériel électrique
+59b MAITRE CUBE | Construction d'autres bâtiments
+59c INTER'STORE | Commerce de gros (commerce interentreprises) de bois et de matériaux de construction
+59d RACINE SUD AGRO PERRET | Commerce de gros (commerce interentreprises) de produits chimiques
+59e VULCAIN SECURITE INCENDIE | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+59f TRANE FRANCE SAS | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+59g FOUSSIER | Commerce de gros (commerce interentreprises) de quincaillerie
+59h TRENOIS DECAMPS | Commerce de gros (commerce interentreprises) de quincaillerie
+59i LEGALLAIS | Commerce de gros (commerce interentreprises) de quincaillerie
+59j AU FORUM DU BATIMENT | Commerce de gros (commerce interentreprises) de quincaillerie
+59k OTIS | Autres travaux d'installation n.c.a.
+59l LES ETABLISSEMENTS GIFFARD | Travaux de menuiserie bois et PVC
+59m HEXAGON METROLOGY SAS | Intermédiaires du commerce en machines, équipements industriels, navires et avions
+59n SCHINDLER | Autres travaux d'installation n.c.a.
+59o DID SECURITE | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+59p PERFORMER C.N.C. | Commerce de gros (commerce interentreprises) de fournitures et équipements industriels div
+59q REALMECA | Mécanique industrielle

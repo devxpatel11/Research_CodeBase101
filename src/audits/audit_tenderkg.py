@@ -202,7 +202,7 @@ def audit_tenderkg():
         ]
     }
 
-    out_file = os.path.join("experiments", "metrics", "tenderkg_audit_report.json")
+    out_file = os.path.join("experiments", "audits", "tenderkg_audit_report.json")
     with open(out_file, "w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
     print(f"\n[SUCCESS] Saved comprehensive TenderKG audit report to {out_file}")
