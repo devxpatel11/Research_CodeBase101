@@ -1,7 +1,7 @@
 """External check of the gate against the French business register. NOT part of the reported results:
 it needs internet access to recherche-entreprises.api.gouv.fr (public, no key, at most 7 requests/s).
 
-  python -m src.frontiers.registry_check fetch     # resumable; about 45 min for 13,033 awarded firms
+  python -m src.frontiers.registry_check fetch     # resumable; about an hour for 15,340 firms
   python -m src.frontiers.registry_check score     # writes experiments/frontiers/registry_check.json
 
 Truth: a firm is not eligible at t when the register shows it closed on or before t (date_fermeture <= t).
@@ -20,27 +20,46 @@ STORE = OUT_DATA / "registry.jsonl"
 URL = "https://recherche-entreprises.api.gouv.fr/search?q={}&minimal=true&per_page=1"
 
 
+FIELDS = dict(state="etat_administratif", closed="date_fermeture", created="date_creation", staff="tranche_effectif_salarie",
+              staff_year="annee_tranche_effectif_salarie", open_sites="nombre_etablissements_ouverts", legal_form="nature_juridique")
+RATE = 5                                                         # requests per second; the service allows 7
+
+
 def fetch():
-    c = pd.read_parquet(OUT_DATA / "companies.parquet")
-    aw = set(pd.read_parquet(OUT_DATA / "awards.parquet").company_id)
-    todo = c[c.company_id.isin(aw)].siren.str.zfill(9)
+    """Every firm in the catalogue. Stores no names. Resumable."""
+    from concurrent.futures import ThreadPoolExecutor
+    from threading import Lock
+    todo = pd.read_parquet(OUT_DATA / "companies.parquet").siren.str.zfill(9).drop_duplicates()
     done = {json.loads(l)["siren"] for l in open(STORE)} if STORE.exists() else set()
-    with open(STORE, "a") as f:
-        for i, s in enumerate(x for x in todo if x not in done):
-            for wait in (0, 5, 30, 120):
-                time.sleep(wait or .2)
-                try:
-                    r = json.load(urllib.request.urlopen(URL.format(s), timeout=30))["results"]
-                    break
-                except Exception as e:
-                    print("retry", s, e)
-            else:
-                sys.exit("register unreachable; run again to resume")
+    todo = [x for x in todo if x not in done]; lock, slot = Lock(), [time.monotonic()]
+
+    def one(s):
+        for wait in (0, 5, 30, 120):
+            time.sleep(wait)
+            with lock:
+                slot[0] = max(slot[0] + 1 / RATE, time.monotonic()); at = slot[0]
+            time.sleep(max(0, at - time.monotonic()))
+            try:
+                r = json.load(urllib.request.urlopen(URL.format(s), timeout=30))["results"]
+            except Exception as e:
+                print("retry", s, e, flush=True); continue
             h = next((x for x in r if x.get("siren") == s), None)
-            f.write(json.dumps(dict(siren=s, found=h is not None, state=h and h.get("etat_administratif"),
-                                    closed=h and h.get("date_fermeture"), created=h and h.get("date_creation"))) + "\n")
-            if i % 200 == 0:
-                f.flush(); print(i, flush=True)
+            return dict(siren=s, found=h is not None, read=time.strftime("%Y-%m-%d"), **{k: h and h.get(v) for k, v in FIELDS.items()})
+
+    missed = 0
+    with open(STORE, "a") as f, ThreadPoolExecutor(4) as ex:
+        for i in range(0, len(todo), 100):                       # small batches keep the file complete if stopped
+            for o in ex.map(one, todo[i:i + 100]):
+                if o is None:
+                    missed += 1
+                else:
+                    f.write(json.dumps(o) + "\n")
+            f.flush()
+            if missed > 50:
+                sys.exit("register unreachable; run again to resume")
+            if i % 1000 == 0:
+                print(i, "of", len(todo), flush=True)
+    print("done;", missed, "not read, run again to retry")
 
 
 def wilson(k, n, z=1.96):
