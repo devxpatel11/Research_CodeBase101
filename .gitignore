@@ -49,7 +49,6 @@ data/frontiers/*.npy
 data/frontiers/*.npz
 data/frontiers/*pool*.parquet
 data/frontiers/boe/pools.parquet
-data/frontiers/registry.jsonl
 data/frontiers/annotation/
 figures/frontiers/*.tif
 

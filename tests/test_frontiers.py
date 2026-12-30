@@ -113,14 +113,33 @@ def test_registry_score_counts_only_firms_closed_before_the_call(tmp_path, monke
     rows = te[te.c.isin(once)].set_index("c"); a, b = once
     day = lambda f, d: str((pub.iloc[rows.q[f]] + pd.Timedelta(days=d)).date())
     S = c.siren.str.zfill(9)
-    (tmp_path / "r.jsonl").write_text("".join(json.dumps(dict(siren=S[f], found=True, closed=x)) + "\n" for f, x in ((a, day(a, 0)), (b, day(b, 1)))))
+    base = dict(found=True, state="A", closed=None, created=None, staff=None, staff_year=None, read="2000-01-01")
+    rows_ = {s: dict(base, siren=s) for s in S}
+    rows_[S[a]].update(state="C", closed=day(a, 0)); rows_[S[b]].update(state="C", closed=day(b, 1))
+    (tmp_path / "r.jsonl").write_text("".join(json.dumps(x) + "\n" for x in rows_.values()))
     monkeypatch.setattr(R, "STORE", tmp_path / "r.jsonl"); monkeypatch.setattr(R, "OUT_RES", tmp_path); R.score()
     o = json.load(open(tmp_path / "registry_check.json"))
-    assert o["firms_found"] == 2 and o["gA"]["false_clearance"]["k"] == 1 and o["gA"]["false_clearance"]["n"] == 2
+    assert o["closed_today"] == 2 and o["cleared_pairs"]["Profile A"]["k"] == 1 and o["cleared_pairs"]["Profile A"]["n"] == len(te)
+    assert o["register_as_reviewer"]["lazy review"]["passed"] == 0
 
 
 def test_activity_labels_are_complete_and_blind():
     d = OUT_DATA / "activity_labels"; k = pd.read_csv(d / "key.csv"); sheet = (d / "sheet.txt").read_text()
-    for f in d.glob("labels_*.csv"):
+    for f in d.glob("labels_pass*.csv"):
         x = pd.read_csv(f, dtype=str); assert sorted(x.item) == sorted(k.item) and x.label.isin(list("012U")).all()
     assert not any(w in sheet for w in ("LambdaMART", "winner", "ELIGIBLE", "REVIEW"))
+
+
+def test_older_history_predates_every_call():
+    h = pd.read_parquet(OUT_DATA / "foppa_history.parquet"); t = pd.read_parquet(OUT_DATA / "tenders.parquet")
+    assert h.year.between(2010, 2020).all() and t["pub"].min() > pd.Timestamp("2020-12-31") and (h.n > 0).all()
+    assert h.company_id.isin(pd.read_parquet(OUT_DATA / "companies.parquet").company_id).all()
+
+
+def test_older_history_counts_match_a_plain_sum():
+    from src.frontiers.external_history import History
+    from src.frontiers.ledger import World
+    w = World(); L = History(w); h = L.h.assign(c=L.c); q = int(np.flatnonzero([len(x) == 5 for x in w.cpv])[-1]); f = L.score(q)
+    for k in (2, 5):
+        x = h[h.cpv.str[:k] == w.cpv[q][:k]].groupby("c").n.sum()
+        assert np.array_equal(np.flatnonzero(f[f"x_cat{k}"]), x.index) and np.allclose(f[f"x_cat{k}"][x.index], x)

@@ -68,7 +68,8 @@ def score():
     """Fixed before the key was joined: fit = label 2, U counts as not fit, rates averaged over raters, bootstrap over lots."""
     k = pd.read_csv(DIR / "key.csv").set_index("item")
     R = {f.stem: pd.read_csv(f, dtype=str).set_index("item").label.reindex(k.index) for f in sorted(DIR.glob("labels_*.csv"))}
-    assert all(r.isin(list("012U")).all() for r in R.values()), "every item needs one label: 2, 1, 0 or U"
+    for n, r in R.items():                           # people may label whole lots only; the model files must be complete
+        assert r.dropna().isin(list("012U")).all() and ("human" in n or r.notna().all()), f"{n}: labels must be 2, 1, 0 or U"
     ai = {n: r for n, r in R.items() if "human" not in n}
     k["fit"] = sum((r == "2").astype(float) for r in ai.values()) / len(ai)
     k["related"] = sum(r.isin(["1", "2"]).astype(float) for r in ai.values()) / len(ai)
@@ -87,8 +88,12 @@ def score():
     for s in ("winner", "random"):
         m = k[s].notna(); c = k[m].groupby("lot").size().reindex(lots, fill_value=0)
         out["controls"][s] = dict(n=int(m.sum()), fit=ci(by(m, "fit"), c), related=ci(by(m, "related"), c))
-    n = list(R); out["agreement"] = {f"{a} / {b}": dict(all_labels=kappa(R[a].to_numpy(), R[b].to_numpy()), fit=kappa((R[a] == "2").to_numpy(), (R[b] == "2").to_numpy()))
-                                    for i, a in enumerate(n) for b in n[i + 1:]}
+    def agree(a, b):
+        m = (a.notna() & b.notna()).to_numpy(); a, b = a[m].to_numpy(str), b[m].to_numpy(str)
+        return dict(all_labels=kappa(a, b), fit=kappa(a == "2", b == "2"), **({} if m.all() else {"items": int(m.sum())}))
+    n = list(R); out["agreement"] = {f"{a} / {b}": agree(R[a], R[b]) for i, a in enumerate(n) for b in n[i + 1:]}
+    for h in (x for x in R if "human" in x):         # controls judged by each person, on the lots that they labeled
+        v = R[h]; out["controls"][h] = {s: dict(n=int(m.sum()), fit=float((v[m] == "2").mean())) for s in ("winner", "random") for m in [k[s].notna() & v.notna()]}
     json.dump(out, open(OUT_RES / "activity_labels.json", "w"), indent=1); print(json.dumps(out, indent=1))
 
 
