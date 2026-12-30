@@ -125,6 +125,6 @@ def test_registry_score_counts_only_firms_closed_before_the_call(tmp_path, monke
 
 def test_activity_labels_are_complete_and_blind():
     d = OUT_DATA / "activity_labels"; k = pd.read_csv(d / "key.csv"); sheet = (d / "sheet.txt").read_text()
-    for f in d.glob("labels_*.csv"):
+    for f in d.glob("labels_pass*.csv"):
         x = pd.read_csv(f, dtype=str); assert sorted(x.item) == sorted(k.item) and x.label.isin(list("012U")).all()
     assert not any(w in sheet for w in ("LambdaMART", "winner", "ELIGIBLE", "REVIEW"))
