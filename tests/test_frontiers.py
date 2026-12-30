@@ -113,10 +113,14 @@ def test_registry_score_counts_only_firms_closed_before_the_call(tmp_path, monke
     rows = te[te.c.isin(once)].set_index("c"); a, b = once
     day = lambda f, d: str((pub.iloc[rows.q[f]] + pd.Timedelta(days=d)).date())
     S = c.siren.str.zfill(9)
-    (tmp_path / "r.jsonl").write_text("".join(json.dumps(dict(siren=S[f], found=True, closed=x)) + "\n" for f, x in ((a, day(a, 0)), (b, day(b, 1)))))
+    base = dict(found=True, state="A", closed=None, created=None, staff=None, staff_year=None, read="2000-01-01")
+    rows_ = {s: dict(base, siren=s) for s in S}
+    rows_[S[a]].update(state="C", closed=day(a, 0)); rows_[S[b]].update(state="C", closed=day(b, 1))
+    (tmp_path / "r.jsonl").write_text("".join(json.dumps(x) + "\n" for x in rows_.values()))
     monkeypatch.setattr(R, "STORE", tmp_path / "r.jsonl"); monkeypatch.setattr(R, "OUT_RES", tmp_path); R.score()
     o = json.load(open(tmp_path / "registry_check.json"))
-    assert o["firms_found"] == 2 and o["gA"]["false_clearance"]["k"] == 1 and o["gA"]["false_clearance"]["n"] == 2
+    assert o["closed_today"] == 2 and o["cleared_pairs"]["Profile A"]["k"] == 1 and o["cleared_pairs"]["Profile A"]["n"] == len(te)
+    assert o["register_as_reviewer"]["lazy review"]["passed"] == 0
 
 
 def test_activity_labels_are_complete_and_blind():
