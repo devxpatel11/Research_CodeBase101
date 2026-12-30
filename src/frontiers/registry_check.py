@@ -14,7 +14,6 @@ import urllib.request
 import numpy as np
 import pandas as pd
 from .config import OUT_DATA, OUT_RES
-from . import gate as G
 
 STORE = OUT_DATA / "registry.jsonl"
 URL = "https://recherche-entreprises.api.gouv.fr/search?q={}&minimal=true&per_page=1"
