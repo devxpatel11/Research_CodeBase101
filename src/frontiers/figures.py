@@ -23,7 +23,7 @@ def style():
 
 
 def letter(ax, s, dx=-0.02, dy=1.04):
-    ax.text(dx, dy, f"({s})", transform=ax.transAxes, fontweight="bold", fontsize=10, ha="right", va="bottom")
+    ax.text(dx, dy, f"({s.upper()})", transform=ax.transAxes, fontweight="bold", fontsize=10, ha="right", va="bottom")
 
 
 def err(v):
