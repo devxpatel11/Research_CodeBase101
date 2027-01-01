@@ -1,5 +1,5 @@
 """Naive re-derivation of headline numbers, sharing no metric or ledger code with the pipeline."""
-import math, numpy as np, pandas as pd
+import math, os, numpy as np, pandas as pd
 D = "data/frontiers/"
 lots, ten, aw, com = (pd.read_parquet(D + f + ".parquet") for f in ("lots", "tenders", "awards", "companies"))
 L = lots.merge(ten[ten.usable], on="tender_id").sort_values(["pub", "tender_id", "lot_id"], kind="stable").reset_index(drop=True)
@@ -41,3 +41,21 @@ for q, g in ex.groupby("q", sort=False).indices.items():
         N.append(sum(1 / math.log2(i + 2) for i, x in enumerate(ids[:10]) if x in w) / sum(1 / math.log2(i + 2) for i in range(min(10, len(w)))))
 t = L.iloc[ex.q.unique()][["lot_id", "pub"]].merge(aw, on="lot_id"); first = W.groupby("company_id").award.min(); new = t.company_id.map(first) >= t["pub"]
 print({"extended ndcg": round(float(np.mean(N)), 4), "extended pool recall": round(float(np.mean(R)), 4), "first-time awards": round(float(new.mean()), 4), "with older history": round(float(t.company_id[new].isin(h.company_id).mean()), 4)})
+
+# the activity-fit labels, straight from the key and the two label files
+k = pd.read_csv(D + "activity_labels/key.csv"); fit = sum((pd.read_csv(f"{D}activity_labels/labels_pass{i}.csv").set_index("item").label.astype(str).reindex(k["item"]) == "2").to_numpy() / 2 for i in (1, 2))
+k["fit"] = fit; sysc = [c for c in k.columns if c.startswith(("LambdaMART", "Similar", "Category"))]
+print({c: round(float((k[k[c] <= 5].groupby("lot").fit.sum() / 5).mean()), 4) for c in sysc})
+
+# who fills the ten places without a gate, and the models with newer text features
+fa = W.groupby("company_id").award.min().reindex(cid).to_numpy()[te.c]; te["new"] = ~(fa < L["pub"].to_numpy()[te.q])
+S5 = S[:, pd.read_parquet(D + "test_pool.parquet", columns=["retrieved"]).retrieved]
+print({"places held by firms without an earlier award": round(float(np.mean([te.assign(s=x).sort_values(["q", "s"], ascending=[True, False], kind="stable").groupby("q").head(10).groupby("q").new.mean().mean() for x in S5])), 4)})
+for f in ("main", "history"):
+    if os.path.exists(D + f"text_scores_{f}.npy"):
+        ex = pd.read_parquet(D + f"text_pool_{f}.parquet"); XS = np.load(D + f"text_scores_{f}.npy"); N = []
+        for q, g in ex.groupby("q", sort=False).indices.items():
+            w = win[L.lot_id[q]]; c = ex.c.to_numpy()[g]
+            for s in XS:
+                ids = cid[c[np.argsort(-s[g], kind="stable")]]; N.append(sum(1 / math.log2(i + 2) for i, x in enumerate(ids[:10]) if x in w) / sum(1 / math.log2(i + 2) for i in range(min(10, len(w)))))
+        print({f"newer text features on the {f} model, ndcg": round(float(np.mean(N)), 4)})
