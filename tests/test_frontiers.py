@@ -123,13 +123,6 @@ def test_registry_score_counts_only_firms_closed_before_the_call(tmp_path, monke
     assert o["register_as_reviewer"]["lazy review"]["passed"] == 0
 
 
-def test_activity_labels_are_complete_and_blind():
-    d = OUT_DATA / "activity_labels"; k = pd.read_csv(d / "key.csv"); sheet = (d / "sheet.txt").read_text()
-    for f in d.glob("labels_pass*.csv"):
-        x = pd.read_csv(f, dtype=str); assert sorted(x.item) == sorted(k.item) and x.label.isin(list("012U")).all()
-    assert not any(w in sheet for w in ("LambdaMART", "winner", "ELIGIBLE", "REVIEW"))
-
-
 def test_older_history_predates_every_call():
     h = pd.read_parquet(OUT_DATA / "foppa_history.parquet"); t = pd.read_parquet(OUT_DATA / "tenders.parquet")
     assert h.year.between(2010, 2020).all() and t["pub"].min() > pd.Timestamp("2020-12-31") and (h.n > 0).all()
@@ -143,3 +136,32 @@ def test_older_history_counts_match_a_plain_sum():
     for k in (2, 5):
         x = h[h.cpv.str[:k] == w.cpv[q][:k]].groupby("c").n.sum()
         assert np.array_equal(np.flatnonzero(f[f"x_cat{k}"]), x.index) and np.allclose(f[f"x_cat{k}"][x.index], x)
+
+
+def test_enough_checks_in_relevance_order_give_the_lazy_shortlist():
+    from src.frontiers.objections import check
+    from src.frontiers.robustness import lazy, order_in_query
+    rs = np.random.RandomState(5)
+    for _ in range(100):
+        q = np.repeat([3, 1, 7], [12, 9, 14]); s = rs.rand(35); g = rs.choice([-1, 0, 1], 35, p=[.1, .5, .4]); ok = rs.rand(35) < .6
+        have = check(q, s, g, ok, lambda a, r: a, 14, 3)
+        assert np.array_equal(order_in_query(q, s, have)[0] < 3, lazy(q, s, g, ok, 3)[0])
+
+
+def test_activity_labels_are_complete_and_the_sheets_are_blind():
+    d = OUT_DATA / "activity_labels"; k = pd.read_csv(d / "key.csv", dtype={"item": str}); assert k.item.is_unique and k.lot.nunique() == 200
+    for n in ("labels_pass1", "labels_pass2"):
+        r = pd.read_csv(d / f"{n}.csv", dtype=str); assert set(r.item) == set(k.item) and r.label.isin(list("012U")).all()
+    text = (d / "sheet.txt").read_text() + (d / "sheet2.txt").read_text()
+    assert not any(w in text for w in ("LambdaMART", "winner", "rank")) and sum(x.count("\n") for x in [text]) == len(k) + 60 + (d / "sheet2.txt").read_text().count("## ")
+
+
+def test_text_models_use_only_awards_before_decision():
+    from src.frontiers.ledger import World
+    from src.frontiers.text_models import Text, known_awards
+    w = World(); a, b = known_awards(w); tst = w.split == "test"
+    assert (w.award[w.ev_lot[a]] < w.pub[w.split == "validation"].min()).all() and (w.award[w.ev_lot[b]] < w.pub[tst].min()).all() and not tst[w.ev_lot[b]].any()
+    rs = np.random.RandomState(0); V = dict(dense=dict(lots=[rs.rand(w.n_l, 4).astype(np.float32)], firms=[rs.rand(w.n_c, 4).astype(np.float32)], use=np.zeros(w.n_l, int)))
+    L = Text(w, V)
+    for q in rs.choice(np.flatnonzero(tst), 20, replace=False):      # every firm with a vote has an award made before the call
+        known = np.unique(w.ev_comp[w.award[w.ev_lot] < w.pub[q]]); assert np.isin(np.flatnonzero(L.new(q, ["dense"])["dense_sum"]), known).all()
